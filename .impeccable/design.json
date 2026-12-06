@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T00:00:00Z",
+  "title": "Design System: Fitness City",
+  "extensions": {
+    "colorMeta": {
+      "ink": { "role": "neutral", "displayName": "Ink Navy", "canonical": "#0E1A2E", "tonalRamp": ["#070D18", "#0E1A2E", "#22314A", "#3B4862", "#5F6B82", "#8D97AA", "#C3CAD6", "#EEF1F6"] },
+      "ink-2": { "role": "neutral", "displayName": "Slate Ink", "canonical": "#3B4862", "tonalRamp": ["#141B29", "#252F43", "#3B4862", "#55617A", "#727D94", "#9AA6BD", "#C9D0DC", "#F0F2F6"] },
+      "ground": { "role": "neutral", "displayName": "Clinical Ground", "canonical": "#F4F6FA", "tonalRamp": ["#262B33", "#4A515D", "#727A88", "#9DA5B2", "#C4CAD4", "#DCE2EC", "#EBEFF5", "#F4F6FA"] },
+      "paper": { "role": "neutral", "displayName": "Paper", "canonical": "#FFFFFF", "tonalRamp": ["#2A2A2A", "#555555", "#7F7F7F", "#A8A8A8", "#CFCFCF", "#E8E8E8", "#F5F5F5", "#FFFFFF"] },
+      "line": { "role": "neutral", "displayName": "Hairline", "canonical": "#DCE2EC", "tonalRamp": ["#2C323C", "#4D5563", "#717B8C", "#9AA6BD", "#BCC5D3", "#DCE2EC", "#EAEEF4", "#F6F8FB"] },
+      "blue": { "role": "primary", "displayName": "Licence Blue", "canonical": "#24489E", "tonalRamp": ["#0C1838", "#152C66", "#24489E", "#3D62B8", "#6B88CC", "#A0B4DE", "#D2DCF0", "#E8EEF9"] },
+      "blue-soft": { "role": "primary", "displayName": "Clinic Blue Wash", "canonical": "#E8EEF9", "tonalRamp": ["#0C1838", "#152C66", "#24489E", "#3D62B8", "#6B88CC", "#A0B4DE", "#D6DFF0", "#E8EEF9"] },
+      "red": { "role": "secondary", "displayName": "Action Red", "canonical": "#C42A30", "tonalRamp": ["#3D0B0D", "#6E1418", "#A62026", "#C42A30", "#D9575C", "#E88C8F", "#F4C3C4", "#FBE6E6"] },
+      "red-hover": { "role": "secondary", "displayName": "Pressed Red", "canonical": "#A62026", "tonalRamp": ["#3D0B0D", "#6E1418", "#A62026", "#C42A30", "#D9575C", "#E88C8F", "#F4C3C4", "#FBE6E6"] },
+      "overlay-navy": { "role": "neutral", "displayName": "Overlay Navy", "canonical": "#0A1222", "tonalRamp": ["#05090F", "#0A1222", "#1A2740", "#33415C", "#5A6780", "#8A95AA", "#C0C7D4", "#EDF0F5"] },
+      "field-start": { "role": "tertiary", "displayName": "Field Blue", "canonical": "#1C3D8F", "tonalRamp": ["#0A1636", "#13295F", "#1C3D8F", "#3657AA", "#6580C4", "#9CAFDB", "#CFD9EF", "#ECF0F9"] },
+      "field-mid": { "role": "tertiary", "displayName": "Field Violet", "canonical": "#46408A", "tonalRamp": ["#17152E", "#2C2858", "#46408A", "#5F59A3", "#8682BE", "#B0ADD7", "#D9D7EE", "#F0EFF8"] },
+      "field-end": { "role": "tertiary", "displayName": "Field Crimson", "canonical": "#A42A3E", "tonalRamp": ["#360D14", "#6A1A27", "#A42A3E", "#BE4A5C", "#D27A88", "#E3A9B2", "#F2D5DA", "#FAEEF0"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero brand line only." },
+      "display-sub": { "displayName": "Display Sub", "purpose": "Light line under the hero brand line." },
+      "headline": { "displayName": "Headline", "purpose": "Section h2, balanced wrap." },
+      "title": { "displayName": "Title", "purpose": "Fact terms, tile titles, state panel headings." },
+      "title-sm": { "displayName": "Title Small", "purpose": "FAQ questions, trainer names, route numbers." },
+      "body": { "displayName": "Body", "purpose": "Running text; 1rem under 760px; measures capped at 62ch." },
+      "label": { "displayName": "Label", "purpose": "Buttons, nav, form labels, link rows. Sentence case." }
+    },
+    "gradients": [
+      { "name": "field", "value": "linear-gradient(118deg, #1C3D8F 0%, #46408A 48%, #A42A3E 100%)", "purpose": "Whole-section background for the approach band and the booking band only." },
+      { "name": "hero-overlay", "value": "radial-gradient(120% 80% at 50% 45%, rgba(10,18,34,0.45) 0%, rgba(10,18,34,0.82) 70%), linear-gradient(180deg, rgba(10,18,34,0.55) 0%, rgba(10,18,34,0.35) 40%, rgba(10,18,34,0.9) 100%)", "purpose": "Ink-navy overlay over the hall photo." }
+    ],
+    "shadows": [
+      { "name": "plate-lift", "value": "0 10px 30px -14px rgba(10,18,34,0.45)", "purpose": "Floating header plate; gains a 1px Hairline ring on scroll." },
+      { "name": "button-lift", "value": "0 10px 22px -12px rgba(6,12,30,0.55)", "purpose": "Primary red buttons." },
+      { "name": "panel-on-field", "value": "0 30px 60px -30px rgba(6,12,30,0.6)", "purpose": "White panels sitting on a gradient field." },
+      { "name": "hover-lift", "value": "0 18px 40px -18px rgba(14,26,46,0.28)", "purpose": "Direction tiles on hover with a 4px rise." }
+    ],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "The single easing for every transition." },
+      { "name": "hover", "value": "0.3s-0.5s", "purpose": "Hover colour, border and lift transitions." },
+      { "name": "route-draw", "value": "transform 1.8s, step fills staggered 0.35s", "purpose": "The one authored motion: diagnostics route line draws once on scroll into view; final step fills red. Rendered pre-drawn under reduced motion." },
+      { "name": "reduced-motion", "value": "durations 0.01ms, delays 0s, smooth scroll off", "purpose": "Global prefers-reduced-motion collapse." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "760px" },
+      { "name": "tablet", "value": "1080px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Red pill for booking, calling or writing. The only red control.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Записаться на диагностику</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; font: 600 1rem/1.2 'Onest', system-ui, sans-serif; color: #fff; background: #C42A30; border: 1.5px solid transparent; border-radius: 999px; text-decoration: none; box-shadow: 0 10px 22px -12px rgba(6,12,30,0.55); transition: background-color 0.35s cubic-bezier(0.16,1,0.3,1), box-shadow 0.35s cubic-bezier(0.16,1,0.3,1), transform 0.35s cubic-bezier(0.16,1,0.3,1); } .ds-btn-primary:hover { background: #A62026; box-shadow: 0 14px 28px -12px rgba(6,12,30,0.6); } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 3px solid #24489E; outline-offset: 3px; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary pill on light ground; turns blue on hover.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\">Яндекс Карты</a>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; font: 600 1rem/1.2 'Onest', system-ui, sans-serif; color: #0E1A2E; background: #fff; border: 1.5px solid #DCE2EC; border-radius: 999px; text-decoration: none; transition: border-color 0.35s cubic-bezier(0.16,1,0.3,1), color 0.35s cubic-bezier(0.16,1,0.3,1); } .ds-btn-outline:hover { border-color: #24489E; color: #24489E; } .ds-btn-outline:focus-visible { outline: 3px solid #24489E; outline-offset: 3px; }"
+    },
+    {
+      "name": "Header Plate",
+      "kind": "nav",
+      "refersTo": "header-plate",
+      "description": "White floating pill holding the logo, pill links and the red phone.",
+      "html": "<div class=\"ds-plate\"><span class=\"ds-logo\">Fitness City</span><nav class=\"ds-nav\"><a href=\"#\">Направления</a><a href=\"#\">Диагностика</a><a href=\"#\">Команда</a><a href=\"#\">Контакты</a></nav><a class=\"ds-phone\" href=\"#\">+7 938 313-77-17</a></div>",
+      "css": ".ds-plate { display: flex; align-items: center; gap: 28px; padding: 10px 12px 10px 22px; background: rgba(255,255,255,0.96); border-radius: 999px; box-shadow: 0 10px 30px -14px rgba(10,18,34,0.45); font-family: 'Onest', system-ui, sans-serif; } .ds-logo { font: 600 1rem 'Geologica', system-ui, sans-serif; color: #0E1A2E; } .ds-nav { display: flex; gap: 6px; margin-inline: auto; } .ds-nav a { padding: 10px 14px; border-radius: 999px; font-size: 0.9375rem; font-weight: 500; color: #0E1A2E; text-decoration: none; transition: background-color 0.3s cubic-bezier(0.16,1,0.3,1), color 0.3s cubic-bezier(0.16,1,0.3,1); } .ds-nav a:hover { background: #E8EEF9; color: #24489E; } .ds-nav a:focus-visible { outline: 3px solid #24489E; outline-offset: 3px; } .ds-phone { display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; font-weight: 600; font-size: 0.9375rem; color: #fff; background: #C42A30; border-radius: 999px; text-decoration: none; } .ds-phone:hover { background: #A62026; }"
+    },
+    {
+      "name": "Tag",
+      "kind": "chip",
+      "refersTo": "chip-tag",
+      "description": "Blue wash pill for specialisations and attributes.",
+      "html": "<span class=\"ds-tag\">ЛФК</span>",
+      "css": ".ds-tag { display: inline-block; padding: 3px 10px; font: 400 0.8125rem/1.5 'Onest', system-ui, sans-serif; color: #24489E; background: #E8EEF9; border-radius: 999px; }"
+    },
+    {
+      "name": "State Selector on Field",
+      "kind": "chip",
+      "refersTo": "card-panel",
+      "description": "Signature interaction: pill toggles on the gradient field driving a white panel.",
+      "html": "<div class=\"ds-field\"><div class=\"ds-states\"><button class=\"ds-state\" aria-selected=\"true\">Напряжение и усталость</button><button class=\"ds-state\" aria-selected=\"false\">Нет сил и энергии</button></div><div class=\"ds-panel\"><h3>Мягкая нагрузка</h3><p>Тренер смотрит на дыхание и пульс, затем выбирает нагрузку.</p></div></div>",
+      "css": ".ds-field { display: grid; gap: 24px; padding: 32px; color: #fff; background: linear-gradient(118deg, #1C3D8F 0%, #46408A 48%, #A42A3E 100%); font-family: 'Onest', system-ui, sans-serif; } .ds-states { display: flex; flex-wrap: wrap; gap: 10px; } .ds-state { min-height: 48px; padding: 0 20px; font: 500 0.9688rem/1.2 'Onest', system-ui, sans-serif; color: #fff; background: rgba(255,255,255,0.08); border: 1.5px solid rgba(255,255,255,0.35); border-radius: 999px; cursor: pointer; transition: background-color 0.35s cubic-bezier(0.16,1,0.3,1), border-color 0.35s cubic-bezier(0.16,1,0.3,1); } .ds-state:hover { border-color: #fff; background: rgba(255,255,255,0.16); } .ds-state[aria-selected=\"true\"] { background: #fff; color: #0E1A2E; border-color: #fff; } .ds-state:focus-visible { outline: 3px solid #fff; outline-offset: 3px; } .ds-panel { display: grid; gap: 14px; padding: 32px; color: #0E1A2E; background: #fff; border-radius: 18px; box-shadow: 0 30px 60px -30px rgba(6,12,30,0.6); } .ds-panel h3 { margin: 0; font: 600 1.5rem/1.2 'Geologica', system-ui, sans-serif; letter-spacing: -0.02em; } .ds-panel p { margin: 0; color: #3B4862; }"
+    },
+    {
+      "name": "Input on Field",
+      "kind": "input",
+      "refersTo": "input-on-field",
+      "description": "White 56px field on the booking gradient; focus turns the border ink.",
+      "html": "<div class=\"ds-field-bg\"><label class=\"ds-label\" for=\"ds-name\">Имя</label><input class=\"ds-input\" id=\"ds-name\" placeholder=\"Как к вам обращаться\"></div>",
+      "css": ".ds-field-bg { display: grid; gap: 8px; padding: 24px; background: linear-gradient(118deg, #1C3D8F 0%, #46408A 48%, #A42A3E 100%); } .ds-label { font: 600 0.9375rem 'Onest', system-ui, sans-serif; color: #fff; } .ds-input { min-height: 56px; padding: 0 18px; font: 400 1.0625rem/1.2 'Onest', system-ui, sans-serif; color: #0E1A2E; background: #fff; border: 2px solid transparent; border-radius: 12px; transition: border-color 0.3s cubic-bezier(0.16,1,0.3,1), box-shadow 0.3s cubic-bezier(0.16,1,0.3,1); } .ds-input::placeholder { color: #69758C; } .ds-input:focus { outline: none; border-color: #0E1A2E; box-shadow: 0 0 0 4px rgba(255,255,255,0.4); }"
+    },
+    {
+      "name": "Ruled List",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Facts separated by 1px hairline rules, no boxes.",
+      "html": "<dl class=\"ds-facts\"><div class=\"ds-fact\"><dt>13 лет</dt><dd>Семейный фитнес-центр, построенный вокруг здоровья клиента.</dd></div><div class=\"ds-fact\"><dt>Медицинская лицензия</dt><dd>Номер и документы в открытом доступе.</dd></div></dl>",
+      "css": ".ds-facts { margin: 0; display: grid; font-family: 'Onest', system-ui, sans-serif; } .ds-fact { display: grid; gap: 8px; padding: 28px 0; border-top: 1px solid #DCE2EC; } .ds-fact:last-child { border-bottom: 1px solid #DCE2EC; } .ds-fact dt { font: 600 1.5rem/1.2 'Geologica', system-ui, sans-serif; letter-spacing: -0.02em; color: #0E1A2E; } .ds-fact dd { margin: 0; color: #3B4862; }"
+    },
+    {
+      "name": "Diagnostics Route",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Four-step route; the blue line draws once, the last step fills red.",
+      "html": "<ol class=\"ds-route\"><li><span class=\"ds-num\">1</span>Беседа</li><li><span class=\"ds-num\">2</span>Осанка</li><li><span class=\"ds-num\">3</span>Подвижность</li><li><span class=\"ds-num ds-last\">4</span>Программа</li></ol>",
+      "css": ".ds-route { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin: 0; padding: 0; list-style: none; font-family: 'Onest', system-ui, sans-serif; color: #3B4862; } .ds-route::before { content: ''; position: absolute; left: 24px; right: 24px; top: 24px; height: 2px; background: #24489E; } .ds-route li { position: relative; display: grid; gap: 12px; } .ds-num { position: relative; z-index: 1; display: grid; place-items: center; width: 50px; height: 50px; font: 600 1.125rem/1 'Geologica', system-ui, sans-serif; color: #fff; background: #24489E; border: 2px solid #24489E; border-radius: 50%; } .ds-last { background: #C42A30; border-color: #C42A30; }"
+    },
+    {
+      "name": "Mobile Action Bar",
+      "kind": "nav",
+      "refersTo": "action-bar-main",
+      "description": "Fixed bottom strip on phones: call, WhatsApp, booking in red.",
+      "html": "<nav class=\"ds-bar\"><a href=\"#\">Позвонить</a><a href=\"#\">WhatsApp</a><a class=\"ds-main\" href=\"#\">Записаться</a></nav>",
+      "css": ".ds-bar { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 8px; padding: 10px 12px; background: rgba(255,255,255,0.97); box-shadow: 0 -10px 30px -12px rgba(10,18,34,0.3); font-family: 'Onest', system-ui, sans-serif; } .ds-bar a { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; font-weight: 600; font-size: 0.9375rem; color: #0E1A2E; background: #F4F6FA; border-radius: 14px; text-decoration: none; } .ds-bar .ds-main { color: #fff; background: #C42A30; } .ds-bar a:focus-visible { outline: 3px solid #24489E; outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Examination Room",
+    "overview": "Fitness that starts with an examination. The system reads as a calm, licensed center rather than a gym: a cool clinical white ground, ink-navy text, hairline rules between facts, and generous air between sections. Information and structure speak in brand blue; only actions speak in brand red. The brand's blue-to-red diagonal gradient survives from the existing identity, but as a whole-section field that the visitor passes through, never as decoration on type or small parts.\n\nThe page opens on a real hall photograph under a deep ink-navy overlay, with the real running-figure logo on a white floating plate. Everything below is quiet: soft rounded containers (18px), pill-shaped controls, two self-hosted Cyrillic faces, and motion limited to hover easing plus one authored moment, the diagnostics route drawing itself once.\n\nThe system rejects the gym template (muscle imagery, membership-card grids, hype colour) and the generic clinic template (stock doctors, icon tiles).",
+    "keyCharacteristics": [
+      "Cool clinical ground (#F4F6FA) with ink-navy text (#0E1A2E), never pure black on white.",
+      "Blue for information and structure, red only for actions.",
+      "Gradient only as a full-bleed section field.",
+      "Pill controls, 18px containers, 12px inputs.",
+      "Hairline-ruled lists instead of boxed cards for facts, FAQ, hours.",
+      "Soft navy-tinted ambient shadows, negative spread; no hard shadows.",
+      "One authored motion; every other movement is a 0.3-0.6s hover ease."
+    ],
+    "rules": [
+      { "name": "The Red Means Act Rule", "body": "Red appears only on something the visitor can press to book, call or write (and on the final route step, which is the visit). Never on headings, icons, borders or information.", "section": "colors" },
+      { "name": "The Field Rule", "body": "The blue-to-red gradient fills an entire section edge to edge. Never on text, buttons, cards, borders or small parts. On a field, the primary button inverts to white with red text so the action stays legible against the red end.", "section": "colors" },
+      { "name": "The Sentence Case Rule", "body": "No uppercase labels, no kickers or eyebrows above headings. The only uppercase text is the legally required medical warning in the footer.", "section": "typography" },
+      { "name": "The Ambient Only Rule", "body": "Every shadow is blurred, navy-tinted and negatively spread. No hard offset shadows, no black shadows.", "section": "elevation" }
+    ],
+    "dos": [
+      "**Do** keep red for actions only: book, call, write.",
+      "**Do** use the gradient as an entire section field, with white text and white panels on it.",
+      "**Do** separate lists of facts with 1px Hairline rules rather than boxing each item.",
+      "**Do** use pills for controls and 18px corners for containers.",
+      "**Do** keep motion to hover easing on `cubic-bezier(0.16, 1, 0.3, 1)` plus the route draw, and honour `prefers-reduced-motion` by collapsing durations.",
+      "**Do** place the real logo on a white plate, both in the header and the footer."
+    ],
+    "donts": [
+      "**Don't** put the gradient on text, buttons, cards or borders.",
+      "**Don't** use red for headings, icons or informational emphasis.",
+      "**Don't** add kickers or eyebrows above headings, or uppercase labels (the footer medical warning is the sole legal exception).",
+      "**Don't** use hard offset or black shadows.",
+      "**Don't** ship the yellow dashed prototype markers; they are build-time placeholders, not part of the system, and must be removed before launch."
+    ]
+  }
+}

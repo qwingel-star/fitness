@@ -1,0 +1,17 @@
+{
+  "_comment": "Тренеры с текущего сайта. photo — путь к фото в images/trainers/ или null. medicalEducation — true/false/null (null = не подтверждено). diplomas — список путей к сканам.",
+  "trainers": [
+    { "id": "bereznitskaya", "name": "Наталья Березницкая", "role": "Функциональный тренинг, ЛФК", "tags": ["Функциональный тренинг", "Восстановительный фитнес", "ЛФК", "Программа 45+"], "directions": ["gym", "lfk", "recovery"], "photo": null, "medicalEducation": null, "diplomas": [] },
+    { "id": "morozov", "name": "Александр Морозов", "role": "Силовой тренинг, функциональный тренинг", "tags": ["Силовой тренинг", "Функциональный тренинг", "Восстановительный фитнес", "ЛФК", "Здоровая спина"], "directions": ["gym", "lfk", "recovery"], "photo": null, "medicalEducation": null, "diplomas": [] },
+    { "id": "gazarov", "name": "Давид Газаров", "role": "Восстановительный фитнес, коррекция осанки", "tags": ["Восстановительный фитнес", "Коррекция осанки", "Силовой тренинг", "Функциональный тренинг", "Коррекция сколиоза", "Работа с дыханием"], "directions": ["gym", "recovery"], "photo": null, "medicalEducation": null, "diplomas": [], "todo": "В видео Instagram — «Дэвид». Уточнить написание" },
+    { "id": "perepelitsyn", "name": "Игорь Перепелицын", "role": "Восстановительный фитнес, коррекция осанки", "tags": ["Восстановительный фитнес", "Коррекция осанки", "Силовой тренинг", "Функциональный тренинг", "Коррекция сколиоза", "Работа с дыханием"], "directions": ["gym", "recovery"], "photo": null, "medicalEducation": null, "diplomas": [] },
+    { "id": "filatova", "name": "Анна Филатова", "role": "Силовой тренинг, стретчинг", "tags": ["Силовой тренинг", "Функциональный тренинг", "Восстановительный фитнес", "Стретчинг", "Коррекция осанки"], "directions": ["gym", "group", "recovery"], "photo": null, "medicalEducation": null, "diplomas": [] },
+    { "id": "balaboyko", "name": "Людмила Балабойко", "role": "Функциональный тренинг, ЛФК", "tags": ["Функциональный тренинг", "Восстановительный фитнес", "Коррекция осанки", "ЛФК"], "directions": ["gym", "lfk", "recovery"], "photo": null, "medicalEducation": null, "diplomas": [] },
+    { "id": "abrosimova", "name": "Анастасия Абросимова", "role": "Групповые занятия, пилатес", "tags": ["Групповые занятия", "Силовой тренинг", "Функциональный тренинг", "Пилатес"], "directions": ["group"], "photo": null, "medicalEducation": null, "diplomas": [] },
+    { "id": "pankratova", "name": "Дарья Панкратова", "role": "Групповые занятия, стретчинг", "tags": ["Групповые занятия", "Силовой тренинг", "Функциональный тренинг", "Стретчинг"], "directions": ["group"], "photo": null, "medicalEducation": null, "diplomas": [] },
+    { "id": "kanevets", "name": "Андрей Каневец", "role": "Силовой тренинг, функциональный тренинг", "tags": ["Силовой тренинг", "Функциональный тренинг", "Восстановительный фитнес"], "directions": ["gym", "recovery"], "photo": null, "medicalEducation": null, "diplomas": [] },
+    { "id": "bayanduryan", "name": "Бениамин Баяндурян", "role": "Групповые занятия, КУДО", "tags": ["Групповые занятия", "КУДО"], "directions": ["group", "kids"], "photo": null, "medicalEducation": null, "diplomas": [], "todo": "Уточнить, ведёт ли детские группы" },
+    { "id": "strokun", "name": "Александра Строкун", "role": "Массаж", "tags": ["Массаж"], "directions": ["massage"], "photo": null, "medicalEducation": null, "diplomas": [] }
+  ],
+  "todo": "Добавить тренера танцев Аллу (фамилия?), отметить, у кого медицинское образование, приложить фото и дипломы"
+}

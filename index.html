@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fitness City — спорт и медицина в Пятигорске</title>
+  <meta name="description" content="Фитнес-центр в Пятигорске с медицинской лицензией: тренажёрный зал, ЛФК и реабилитация, первичная диагностика, детский фитнес и танцы.">
+  <meta name="theme-color" content="#0E1A2E">
+  <link rel="preload" href="assets/fonts/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.2 3.5h3.1l1.6 4.1-2 1.3a11 11 0 0 0 5.2 5.2l1.3-2 4.1 1.6v3.1a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3.2 5.7a2 2 0 0 1 2-2.2Z"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M4.5 19.5 5.6 16A8.2 8.2 0 1 1 8.3 18.6Z"/><path d="M9.2 8.6c.2-.5.5-.5.8-.5h.5l.9 2.1-.6.8a5 5 0 0 0 2.5 2.4l.8-.6 2 .9v.5c0 .5-.6 1.3-1.5 1.3-2.6 0-5.9-3-5.9-5.6 0-.6.2-1 .5-1.3Z"/></symbol>
+  <symbol id="i-telegram" viewBox="0 0 24 24"><path d="M20.5 4.5 3.6 11.1l5.3 1.9 2 6.1 3-3.5 4.4 3.3Z"/><path d="m8.9 13 8.4-5.6-6.4 7.1"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3.5h7l4 4v13H7Z"/><path d="M14 3.5v4h4M10 12.5h5M10 16h5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.8" r="2.3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4L19 7"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m10.3 8.8 4.8 3.2-4.8 3.2Z"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<div class="data-notice" id="data-notice" hidden>
+  Часть данных (тренеры, часы работы, цены) не загрузилась. Откройте сайт через файл <b>start-site.cmd</b> — так браузер сможет прочитать папку <code>data</code>.
+</div>
+
+<header class="site-header" id="top">
+  <div class="header-plate">
+    <a class="logo" href="#top" aria-label="Fitness City — на главную">
+      <img src="images/logo.png" alt="Fitness City" width="662" height="240">
+    </a>
+    <nav class="nav" id="nav" aria-label="Основное меню">
+      <a href="#directions">Услуги и диагностика</a>
+      <a href="#trainers">Тренеры</a>
+      <a href="#visit">Расписание и цены</a>
+      <a href="#contacts">Контакты и документы</a>
+    </nav>
+    <a class="header-phone" href="tel:+79383137717" data-bind="phone-link">
+      <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+      <span data-bind="phone-display">+7 (938) 313-77-17</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">
+      <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+      <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Первый экран -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-media" aria-hidden="true">
+      <img src="images/hall-strength.jpg" alt="" width="960" height="1280" fetchpriority="high">
+    </div>
+    <div class="hero-inner">
+      <h1 class="hero-title" id="hero-title">Fitness City</h1>
+      <p class="hero-sub">Спорт и медицина</p>
+      <p class="hero-lead">Эффективные тренировки, восстановление и&nbsp;укрепление здоровья</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#booking">Записаться на диагностику</a>
+        <a class="btn btn-ghost" href="tel:+79383137717" data-bind="phone-link">
+          <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Позвонить
+        </a>
+        <a class="btn btn-ghost" href="https://wa.me/79383137717" data-bind="whatsapp-link" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="https://t.me/+79383137717" data-bind="telegram-link" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg>Telegram
+        </a>
+      </div>
+      <ul class="hero-tags" aria-label="Коротко о центре">
+        <li>Медицинская лицензия</li>
+        <li>Диагностика перед нагрузкой</li>
+        <li>ЛФК и реабилитация</li>
+        <li>Дети с 5–6 лет</li>
+      </ul>
+    </div>
+    <a class="hero-license" href="#documents">
+      <svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg>
+      <span>Медицинская лицензия <b data-bind="license-number">№ ЛО41-01197-26/07349529</b> от <span data-bind="license-date">09.10.2026</span></span>
+    </a>
+    <p class="photo-note">Временное фото<span class="pn-more">. Нужен горизонтальный снимок зала от 2400 px</span></p>
+  </section>
+
+  <!-- Доверие -->
+  <section class="trust section" aria-labelledby="trust-title">
+    <div class="wrap trust-grid">
+      <div class="trust-intro">
+        <h2 id="trust-title">Мы всегда были про здоровье. Теперь это подтверждено медицинской лицензией</h2>
+        <p class="measure">Фитнес — это не только про мышцы. Это про здоровье, безопасность и долголетие. Поэтому в Fitness City сначала смотрят, как работает ваше тело, и только потом подбирают нагрузку.</p>
+        <figure class="video-slot">
+          <img src="images/hall-windows.jpg" alt="Зал Fitness City с панорамными окнами" width="960" height="1280" loading="lazy">
+          <figcaption>
+            <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>
+            Место для видео: фигурка из логотипа оживает в зале (logo-anim.mp4)
+          </figcaption>
+        </figure>
+      </div>
+      <dl class="facts">
+        <div class="fact">
+          <dt><span data-bind="years">13</span> лет в Пятигорске</dt>
+          <dd>Семейный фитнес-центр, который с первого дня строил работу вокруг здоровья клиента. <span class="todo">Подтвердить год открытия</span></dd>
+        </div>
+        <div class="fact">
+          <dt>Медицинская лицензия</dt>
+          <dd><span data-bind="license-full">№ ЛО41-01197-26/07349529 от 09.10.2026</span>. Скан лицензии в разделе <a href="#documents">«Документы»</a>.</dd>
+        </div>
+        <div class="fact">
+          <dt>Специалисты с медицинским образованием</dt>
+          <dd>В команде есть тренеры с медицинским образованием. Дипломы можно посмотреть в профилях тренеров. <span class="todo">Уточнить, у кого именно</span></dd>
+        </div>
+        <div class="fact">
+          <dt>Для всей семьи</dt>
+          <dd>Взрослые, дети с 5–6 лет, программа 45+. Одна команда и одна логика: сначала диагностика, потом занятия.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Подход: нагрузка под состояние -->
+  <section class="approach section field" aria-labelledby="approach-title">
+    <div class="wrap approach-grid">
+      <div class="approach-head">
+        <h2 id="approach-title">Нагрузка под ваше состояние</h2>
+        <p class="measure">Не каждому сегодня нужна тяжёлая тренировка. Тренер сначала смотрит, с чем вы пришли: дыхание, пульс, напряжение. И только потом выбирает нагрузку. Мы называем это стратегией сохранения ресурса.</p>
+        <p class="approach-ask">С чем вы приходите?</p>
+        <div class="states" role="tablist" aria-label="Ваше состояние">
+          <button class="state" role="tab" id="tab-tense" aria-controls="panel-tense" aria-selected="true">Напряжение и усталость</button>
+          <button class="state" role="tab" id="tab-low" aria-controls="panel-low" aria-selected="false" tabindex="-1">Нет сил и энергии</button>
+          <button class="state" role="tab" id="tab-injury" aria-controls="panel-injury" aria-selected="false" tabindex="-1">Восстановление после травмы</button>
+          <button class="state" role="tab" id="tab-strength" aria-controls="panel-strength" aria-selected="false" tabindex="-1">Хочу стать сильнее</button>
+        </div>
+      </div>
+      <div class="state-panels">
+        <article class="state-panel" role="tabpanel" id="panel-tense" aria-labelledby="tab-tense" tabindex="0">
+          <h3>Сначала — успокоить нервную систему</h3>
+          <p>Если вы прибежали на тренировку с высоким пульсом и плечами «у ушей», интенсивная нагрузка только добавит стресса. Начинаем с контроля дыхания, плавных и осознанных движений. Лечебная физкультура здесь работает как инструмент балансировки, а не как ещё один источник напряжения.</p>
+          <p class="panel-focus"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Дыхание · плавные движения · ЛФК</p>
+        </article>
+        <article class="state-panel" role="tabpanel" id="panel-low" aria-labelledby="tab-low" tabindex="0" hidden>
+          <h3>Мягко включить в работу</h3>
+          <p>Если сил нет и хочется только лежать, нагрузку, наоборот, аккуратно повышают: стимулирующие упражнения помогают включиться. Темп подбирают так, чтобы после занятия оставались силы на остаток дня.</p>
+          <p class="panel-focus"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Стимулирующие упражнения · постепенный темп</p>
+        </article>
+        <article class="state-panel" role="tabpanel" id="panel-injury" aria-labelledby="tab-injury" tabindex="0" hidden>
+          <h3>Восстановление под контролем специалиста</h3>
+          <p>После травмы или операции начинаем с диагностики, затем переходим к восстановительным тренировкам и ЛФК. Задача — снова научиться двигаться правильно и корректно, постепенно возвращая нагрузку.</p>
+          <p class="panel-focus"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Диагностика · ЛФК · восстановительный фитнес</p>
+        </article>
+        <article class="state-panel" role="tabpanel" id="panel-strength" aria-labelledby="tab-strength" tabindex="0" hidden>
+          <h3>Сила без перекосов</h3>
+          <p>Силовые тренировки в зале дополняем терапевтическими упражнениями: так нагрузка остаётся сбалансированной, тело лучше адаптируется и восстанавливается.</p>
+          <p class="panel-focus"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Силовой тренинг · терапевтические упражнения</p>
+        </article>
+        <a class="btn btn-light" href="#booking">Обсудить на диагностике</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Первичная диагностика -->
+  <section class="diagnostics section" id="diagnostics" aria-labelledby="diag-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="diag-title">Первый визит — это диагностика</h2>
+        <p class="measure">Перед тем как подобрать программу, тренер смотрит, как работает ваше тело. Это спокойная процедура: ничего не нужно уметь заранее.</p>
+      </div>
+      <ol class="route" data-route>
+        <li class="route-step">
+          <span class="route-num" aria-hidden="true">1</span>
+          <h3>Визуальная диагностика</h3>
+          <p>На стенде с лазерной разметкой тренер оценивает положение частей тела относительно друг друга. Вы выполняете простые наклоны и функциональные пробы.</p>
+        </li>
+        <li class="route-step">
+          <span class="route-num" aria-hidden="true">2</span>
+          <h3>Мышечное тестирование</h3>
+          <p>Проверяем опорно-двигательный аппарат: насколько мышцы сильны и готовы к нагрузке.</p>
+        </li>
+        <li class="route-step">
+          <span class="route-num" aria-hidden="true">3</span>
+          <h3>Замеры и фиксация</h3>
+          <p>Рост, вес, объёмы. Фото и видео делаем только с вашего согласия: они нужны, чтобы потом сравнить изменения.</p>
+        </li>
+        <li class="route-step">
+          <span class="route-num" aria-hidden="true">4</span>
+          <h3>План занятий</h3>
+          <p>Тренер объясняет, что увидел, и предлагает направления и программу именно для вас.</p>
+        </li>
+      </ol>
+      <div class="diag-foot">
+        <div class="diag-kids">
+          <h3>Для детей</h3>
+          <p>Детей принимаем с 5–6 лет. Диагностика проходит в присутствии родителей: можно сидеть рядом и наблюдать за всей процедурой.</p>
+        </div>
+        <dl class="diag-meta">
+          <div><dt>Стоимость</dt><dd data-bind="diag-price"><span class="todo">Уточняется</span></dd></div>
+          <div><dt>Что взять</dt><dd>Удобную спортивную одежду и сменную обувь</dd></div>
+        </dl>
+        <a class="btn btn-primary" href="#booking" data-direction="diagnostics">Записаться на диагностику</a>
+      </div>
+      <p class="fine">Первичная диагностика — это функциональная оценка движения и мышц. Она не заменяет консультацию врача и не является постановкой диагноза.</p>
+    </div>
+  </section>
+
+  <!-- Направления -->
+  <section class="directions section" id="directions" aria-labelledby="dir-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="dir-title">Направления</h2>
+        <p class="measure">Начать можно с любого: первая встреча всё равно начнётся с диагностики или консультации.</p>
+      </div>
+      <div class="tiles">
+        <a class="tile tile-photo tile-gym" href="#booking" data-direction="gym">
+          <img src="images/hall-cardio-mountains.jpg" alt="" width="960" height="1280" loading="lazy">
+          <span class="tile-body">
+            <span class="tile-title">Тренажёрный зал</span>
+            <span class="tile-text">Кардио и силовые тренажёры, свободные веса, панорамные окна с видом на горы</span>
+            <span class="tile-go">Записаться<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </span>
+        </a>
+        <a class="tile tile-photo tile-lfk" href="#booking" data-direction="lfk">
+          <img src="images/hall-windows.jpg" alt="" width="960" height="1280" loading="lazy">
+          <span class="tile-body">
+            <span class="tile-title">ЛФК и реабилитация</span>
+            <span class="tile-text">Лечебная физкультура и восстановительные тренировки после травм и операций, при проблемах со спиной и осанкой</span>
+            <span class="tile-go">Записаться<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </span>
+        </a>
+        <a class="tile tile-blue tile-diag" href="#diagnostics">
+          <span class="ph-label">Фото стенда с лазерной разметкой</span>
+          <span class="tile-body">
+            <span class="tile-title">Первичная диагностика</span>
+            <span class="tile-text">Оценка осанки, подвижности и силы мышц перед началом занятий</span>
+            <span class="tile-go">Как проходит<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </span>
+        </a>
+        <a class="tile tile-placeholder tile-kids" href="#booking" data-direction="kids">
+          <span class="ph-label">Фото детской группы</span>
+          <span class="tile-body">
+            <span class="tile-title">Детский фитнес</span>
+            <span class="tile-text">«Умный фитнес» с 5–6 лет: правильные двигательные навыки с раннего возраста</span>
+            <span class="tile-go">Записаться<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </span>
+        </a>
+        <a class="tile tile-placeholder tile-dance" href="#booking" data-direction="dance">
+          <span class="ph-label">Фото с занятия по танцам</span>
+          <span class="tile-body">
+            <span class="tile-title">Танцевальные направления</span>
+            <span class="tile-text">High Heels и стрип-пластика для девушек: пластичность, гибкость, уверенность в движении</span>
+            <span class="tile-go">Записаться<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </span>
+        </a>
+      </div>
+      <p class="more-line">Также массаж, кинезиотерапия, анализ состава тела, консультации по питанию. Подробности будут на странице «Услуги и диагностика».</p>
+    </div>
+  </section>
+
+  <!-- Тренеры -->
+  <section class="trainers section" id="trainers" aria-labelledby="tr-title">
+    <div class="wrap">
+      <div class="section-head section-head-row">
+        <div>
+          <h2 id="tr-title">Команда</h2>
+          <p class="measure">Функциональный и силовой тренинг, ЛФК, восстановительный фитнес, групповые программы и массаж.</p>
+        </div>
+        <div class="strip-controls" aria-hidden="true">
+          <button class="round-btn" type="button" data-strip="prev" tabindex="-1"><svg class="icon flip" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <button class="round-btn" type="button" data-strip="next" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <ul class="trainer-strip" id="trainer-strip" aria-label="Тренеры">
+      <li class="trainer trainer-loading">Загрузка списка тренеров…</li>
+    </ul>
+    <div class="wrap">
+      <p class="more-line">Профили с дипломами и сертификатами появятся на странице «Тренеры». <span class="todo">Нужны фото тренеров</span></p>
+    </div>
+  </section>
+
+  <!-- Отзывы -->
+  <section class="reviews section" aria-labelledby="rev-title">
+    <div class="wrap">
+      <div class="section-head section-head-row">
+        <div>
+          <h2 id="rev-title">Отзывы</h2>
+          <p class="measure">Публикуем только настоящие отзывы клиентов с тех площадок, где их оставили.</p>
+        </div>
+        <div class="review-links">
+          <a class="btn btn-outline" href="#" data-bind="yandex-link" target="_blank" rel="noopener">Яндекс Карты</a>
+          <a class="btn btn-outline" href="#" data-bind="twogis-link" target="_blank" rel="noopener">2ГИС</a>
+        </div>
+      </div>
+      <ul class="review-slots">
+        <li class="review-slot">Место для отзыва из Яндекс Карт: текст, имя, дата</li>
+        <li class="review-slot">Место для отзыва из 2ГИС: текст, имя, дата</li>
+        <li class="review-slot">Место для отзыва: текст, имя, дата</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Вопрос-ответ -->
+  <section class="faq section" aria-labelledby="faq-title">
+    <div class="wrap faq-grid">
+      <h2 id="faq-title">Вопрос — ответ</h2>
+      <div class="faq-list">
+        <details>
+          <summary>С чего начинается знакомство?</summary>
+          <p>С первичной диагностики или консультации: так тренер сразу понимает, какая нагрузка вам подходит, и предлагает программу.</p>
+        </details>
+        <details>
+          <summary>Как записаться?</summary>
+          <p>Позвоните администратору, напишите в WhatsApp или Telegram, либо оставьте заявку в форме ниже: она откроет WhatsApp с готовым сообщением.</p>
+        </details>
+        <details>
+          <summary>Что взять с собой?</summary>
+          <p>Удобную спортивную одежду, чистую сменную обувь, воду и полотенце.</p>
+        </details>
+        <details>
+          <summary>Есть ли душевые и раздевалки?</summary>
+          <p><span class="todo">Уточнить у администратора: душевые, раздевалки, шкафчики</span></p>
+        </details>
+        <details>
+          <summary>С какого возраста можно заниматься детям?</summary>
+          <p>Детский «умный фитнес» — с 5–6 лет. Первичная диагностика ребёнка проходит в присутствии родителей.</p>
+        </details>
+        <details>
+          <summary>Можно ли заморозить абонемент?</summary>
+          <p>Абонементы на 3, 6 и 12 месяцев можно продлить: на 2 недели, 1 месяц и 2 месяца соответственно. Подробные условия уточняйте у администратора.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Запись и контакты -->
+  <section class="booking section field" id="booking" aria-labelledby="book-title">
+    <div class="wrap booking-grid">
+      <div class="booking-form-wrap">
+        <h2 id="book-title">Запишитесь на первичную диагностику</h2>
+        <p class="measure">Оставьте имя и телефон, и форма откроет WhatsApp с готовым сообщением администратору. Ваши данные не сохраняются на сайте.</p>
+        <form class="booking-form" id="booking-form" novalidate>
+          <div class="field-row">
+            <label for="f-name">Имя</label>
+            <input id="f-name" name="name" type="text" autocomplete="given-name" required maxlength="60" aria-describedby="e-name">
+            <p class="field-error" id="e-name" hidden>Напишите, как к вам обращаться.</p>
+          </div>
+          <div class="field-row">
+            <label for="f-phone">Телефон</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required aria-describedby="e-phone">
+            <p class="field-error" id="e-phone" hidden>Проверьте номер: нужно 10 цифр после +7.</p>
+          </div>
+          <div class="field-row">
+            <label for="f-direction">Что вас интересует</label>
+            <select id="f-direction" name="direction">
+              <option value="diagnostics">Первичная диагностика</option>
+              <option value="consult">Консультация</option>
+              <option value="gym">Тренажёрный зал</option>
+              <option value="lfk">ЛФК и реабилитация</option>
+              <option value="kids">Детский фитнес</option>
+              <option value="dance">Танцевальные направления</option>
+            </select>
+          </div>
+          <label class="consent">
+            <input type="checkbox" name="consent" id="f-consent" required aria-describedby="e-consent">
+            <span>Согласен(на) на обработку персональных данных <span class="todo todo-light">ссылка на политику после её подготовки</span></span>
+          </label>
+          <p class="field-error" id="e-consent" hidden>Без согласия мы не можем принять заявку.</p>
+          <button class="btn btn-primary btn-wide" type="submit">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Отправить в WhatsApp
+          </button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="contact-card" id="contacts">
+        <h3>Контакты</h3>
+        <ul class="contact-list">
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+            <a href="tel:+79383137717" data-bind="phone-link"><span data-bind="phone-display">+7 (938) 313-77-17</span></a>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            <a href="https://wa.me/79383137717" data-bind="whatsapp-link" target="_blank" rel="noopener">Написать в WhatsApp</a>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg>
+            <a href="https://t.me/+79383137717" data-bind="telegram-link" target="_blank" rel="noopener">Написать в Telegram</a>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+            <span><span data-bind="address">г. Пятигорск, ул. Коллективная, д. 36, стр. 2, 2 этаж</span>
+            <span class="todo todo-light">Сверить адрес: 36 или 3Б</span></span>
+          </li>
+        </ul>
+        <div class="map-links">
+          <a href="#" data-bind="yandex-link" target="_blank" rel="noopener">Маршрут в Яндекс Картах<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a href="#" data-bind="twogis-link" target="_blank" rel="noopener">Маршрут в 2ГИС<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+
+        <h3 id="visit">Часы работы</h3>
+        <table class="hours" id="hours">
+          <tbody>
+            <tr><th scope="row">Пн–Сб</th><td>08:00 – 22:00</td></tr>
+            <tr><th scope="row">Воскресенье</th><td>08:00 – 20:00</td></tr>
+          </tbody>
+        </table>
+        <p class="small" data-bind="holiday-note">В праздничные дни график может меняться — уточняйте по телефону.</p>
+        <p class="small">Цены и расписание групповых занятий будут на странице «Расписание и цены».</p>
+
+        <h3 id="documents">Документы</h3>
+        <div class="doc-card">
+          <svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg>
+          <span>Медицинская лицензия<br><b data-bind="license-full">№ ЛО41-01197-26/07349529 от 09.10.2026</b></span>
+        </div>
+        <p class="small"><span class="todo todo-light">Нужен скан лицензии: откроется крупно, с листанием</span></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <span class="footer-logo"><img src="images/logo.png" alt="Fitness City" width="662" height="240" loading="lazy"></span>
+      <p>Семейный фитнес-центр в Пятигорске. Спорт и медицина.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Разделы">
+      <a href="#directions">Услуги и диагностика</a>
+      <a href="#trainers">Тренеры</a>
+      <a href="#visit">Расписание и цены</a>
+      <a href="#contacts">Контакты и документы</a>
+    </nav>
+    <div class="footer-contacts">
+      <a href="tel:+79383137717" data-bind="phone-link"><span data-bind="phone-display">+7 (938) 313-77-17</span></a>
+      <span data-bind="address-short">ул. Коллективная, 36, стр. 2</span>
+      <span class="todo todo-dark">Instagram и VK: нужны ссылки</span>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p class="warning" data-bind="medical-warning">Имеются противопоказания. Необходима консультация специалиста.</p>
+    <p>Медицинская лицензия <span data-bind="license-full">№ ЛО41-01197-26/07349529 от 09.10.2026</span> · © <span data-bind="year">2026</span> Fitness City · Политика конфиденциальности <span class="todo todo-dark">в подготовке</span></p>
+  </div>
+</footer>
+
+<nav class="action-bar" aria-label="Быстрая связь">
+  <a href="tel:+79383137717" data-bind="phone-link"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Позвонить</a>
+  <a href="https://wa.me/79383137717" data-bind="whatsapp-link" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</a>
+  <a class="action-main" href="#booking">Записаться</a>
+</nav>
+
+</body>
+</html>
