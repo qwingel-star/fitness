@@ -1,264 +1,402 @@
 ---
-name: Fitness City
-description: Licensed fitness and medical center in Pyatigorsk; a calm clinical route from the first look to the first visit.
+name: Fitness City — прототип v2
+description: Семейный медицинский и фитнес-центр в Пятигорске; первый визит как маршрут по терренкуру, а не продажа.
 colors:
-  ink: "#0E1A2E"
-  ink-2: "#3B4862"
-  ground: "#F4F6FA"
-  paper: "#FFFFFF"
-  line: "#DCE2EC"
-  blue: "#24489E"
-  blue-soft: "#E8EEF9"
-  red: "#C42A30"
-  red-hover: "#A62026"
-  overlay-navy: "#0A1222"
-  field-start: "#1C3D8F"
-  field-mid: "#46408A"
-  field-end: "#A42A3E"
+  ground: "#F3EEE6"
+  paper: "#FCFAF6"
+  sand: "#E7DED0"
+  line: "#DED5C8"
+  line-soft: "#E9E2D7"
+  ink: "#1B2631"
+  ink-2: "#4A5461"
+  ink-3: "#5E6773"
+  act: "#A94F30"
+  act-hover: "#91422A"
+  act-soft: "#F1E4D9"
+  fit-deep: "#8A3D23"
+  fit-line: "rgba(138, 61, 35, 0.2)"
+  med: "#2E6153"
+  med-deep: "#23483F"
+  med-field: "#E3E8E0"
+  med-line: "#C7D4CA"
+  med-accent: "#BFDCCC"
+  on-med: "#F3EEE6"
+  on-med-2: "#CFDDD3"
+  care: "#7A5674"
+  care-deep: "#67465F"
+  care-field: "#EFE4E4"
+  care-line: "#DECCD0"
+  kids: "#B9822E"
+  kids-field: "#F4EAD8"
+  gold: "#C38B1E"
+  night: "#1A242E"
+  on-night: "#F3EEE6"
+  on-night-2: "#AEB6BF"
+  night-line: "rgba(243, 238, 230, 0.14)"
+  act-on-night: "#E28A66"
+  todo-bg: "#FBF1D9"
+  todo-ink: "#6B4A12"
 typography:
   display:
-    fontFamily: "Geologica, Segoe UI, system-ui, sans-serif"
-    fontSize: "clamp(3.25rem, 10vw, 6rem)"
-    fontWeight: 600
-    lineHeight: 0.98
-    letterSpacing: "-0.04em"
-  display-sub:
-    fontFamily: "Geologica, Segoe UI, system-ui, sans-serif"
-    fontSize: "clamp(1.5rem, 3.4vw, 2.375rem)"
-    fontWeight: 300
-    letterSpacing: "-0.02em"
+    fontFamily: "Geologica, Onest, system-ui, sans-serif"
+    fontSize: "clamp(2.5rem, 1.35rem + 3.9vw, 4.75rem)"
+    fontWeight: 330
+    lineHeight: 1.02
+    letterSpacing: "-0.035em"
+  display-page:
+    fontFamily: "Geologica, Onest, system-ui, sans-serif"
+    fontSize: "clamp(2.3rem, 1.45rem + 2.9vw, 4rem)"
+    fontWeight: 330
+    lineHeight: 1.02
+    letterSpacing: "-0.035em"
   headline:
-    fontFamily: "Geologica, Segoe UI, system-ui, sans-serif"
-    fontSize: "clamp(2rem, 4.2vw, 3.25rem)"
-    fontWeight: 600
-    lineHeight: 1.08
+    fontFamily: "Geologica, Onest, system-ui, sans-serif"
+    fontSize: "clamp(1.9rem, 1.3rem + 1.9vw, 2.85rem)"
+    fontWeight: 380
+    lineHeight: 1.06
     letterSpacing: "-0.03em"
   title:
-    fontFamily: "Geologica, Segoe UI, system-ui, sans-serif"
-    fontSize: "clamp(1.375rem, 2.2vw, 1.75rem)"
-    fontWeight: 600
+    fontFamily: "Geologica, Onest, system-ui, sans-serif"
+    fontSize: "1.3rem"
+    fontWeight: 460
     lineHeight: 1.2
-    letterSpacing: "-0.02em"
-  title-sm:
-    fontFamily: "Geologica, Segoe UI, system-ui, sans-serif"
-    fontSize: "1.125rem"
-    fontWeight: 500
-    lineHeight: 1.35
+    letterSpacing: "-0.015em"
+  figure:
+    fontFamily: "Geologica, Onest, system-ui, sans-serif"
+    fontSize: "2rem"
+    fontWeight: 380
+    lineHeight: 1
+    letterSpacing: "-0.025em"
+    fontFeature: "tnum"
+  lead:
+    fontFamily: "Onest, system-ui, sans-serif"
+    fontSize: "clamp(1.08rem, 1rem + 0.35vw, 1.25rem)"
+    fontWeight: 400
+    lineHeight: 1.55
   body:
-    fontFamily: "Onest, Segoe UI, system-ui, sans-serif"
-    fontSize: "1.0625rem"
+    fontFamily: "Onest, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
+    fontSize: "17px"
     fontWeight: 400
     lineHeight: 1.6
   label:
-    fontFamily: "Onest, Segoe UI, system-ui, sans-serif"
-    fontSize: "0.9375rem"
+    fontFamily: "Onest, system-ui, sans-serif"
+    fontSize: "0.875rem"
     fontWeight: 600
-    lineHeight: 1.2
+    lineHeight: 1
 rounded:
   sm: "12px"
-  md: "18px"
+  md: "20px"
+  lg: "28px"
   pill: "999px"
 spacing:
-  gutter: "clamp(16px, 4vw, 40px)"
-  section: "clamp(72px, 10vw, 136px)"
-  wrap: "1200px"
-  stack: "18px"
-  grid-gap: "16px"
+  wrap: "1240px"
+  gutter: "clamp(20px, 4vw, 48px)"
+  section: "clamp(72px, 9vw, 128px)"
+  section-tight: "clamp(56px, 6vw, 88px)"
+  header: "76px"
 components:
-  button-primary:
-    backgroundColor: "{colors.red}"
+  button-act:
+    backgroundColor: "{colors.act}"
     textColor: "{colors.paper}"
+    rounded: "{rounded.pill}"
+    padding: "0 1.35rem"
+    height: "50px"
     typography: "{typography.label}"
-    rounded: "{rounded.pill}"
-    padding: "0 24px"
-    height: "52px"
-  button-primary-hover:
-    backgroundColor: "{colors.red-hover}"
-  button-primary-on-field:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.red}"
-    rounded: "{rounded.pill}"
-  button-outline:
-    backgroundColor: "{colors.paper}"
+  button-act-hover:
+    backgroundColor: "{colors.act-hover}"
+  button-ghost:
+    backgroundColor: "transparent"
     textColor: "{colors.ink}"
     rounded: "{rounded.pill}"
-    padding: "0 24px"
-    height: "52px"
-  button-ghost-on-dark:
-    textColor: "{colors.paper}"
-    rounded: "{rounded.pill}"
-    padding: "0 24px"
-    height: "52px"
-  header-plate:
+    padding: "0 1.35rem"
+    height: "50px"
+  button-sm:
+    padding: "0 1.05rem"
+    height: "42px"
+  chip:
     backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink-2}"
     rounded: "{rounded.pill}"
-    padding: "10px 12px 10px 22px"
-  nav-link-hover:
-    backgroundColor: "{colors.blue-soft}"
-    textColor: "{colors.blue}"
+    padding: "0 1rem"
+    height: "44px"
+  chip-active:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.on-night}"
+  tag-med:
+    textColor: "{colors.med-deep}"
     rounded: "{rounded.pill}"
-    padding: "10px 14px"
-  chip-tag:
-    backgroundColor: "{colors.blue-soft}"
-    textColor: "{colors.blue}"
+    height: "30px"
+  tag-fit:
+    textColor: "{colors.fit-deep}"
     rounded: "{rounded.pill}"
-    padding: "3px 10px"
-  card-panel:
+    height: "30px"
+  tag-care:
+    textColor: "{colors.care-deep}"
+    rounded: "{rounded.pill}"
+    height: "30px"
+  path-step-main:
+    backgroundColor: "{colors.act-soft}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.md}"
+    padding: "1rem 1.1rem"
+  poster:
+    backgroundColor: "{colors.med-deep}"
+    textColor: "{colors.med-accent}"
+    rounded: "{rounded.lg}"
+  fork-card:
+    backgroundColor: "{colors.med-deep}"
+    textColor: "{colors.on-med}"
+    rounded: "{rounded.lg}"
+    padding: "22px 34px"
+  license-card:
+    backgroundColor: "{colors.med-deep}"
+    textColor: "{colors.on-med}"
+    rounded: "{rounded.lg}"
+    padding: "28px 42px"
+  slot-card:
     backgroundColor: "{colors.paper}"
     textColor: "{colors.ink}"
     rounded: "{rounded.md}"
-    padding: "clamp(28px, 4vw, 44px)"
-  input-on-field:
+    padding: "24px"
+  sat-chip-selected:
+    backgroundColor: "{colors.on-med}"
+    textColor: "{colors.med-deep}"
+    rounded: "14px"
+  card:
     backgroundColor: "{colors.paper}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.sm}"
-    padding: "0 18px"
-    height: "56px"
-  action-bar-main:
-    backgroundColor: "{colors.red}"
-    textColor: "{colors.paper}"
-    height: "50px"
+    rounded: "{rounded.md}"
+  hero-license:
+    textColor: "{colors.med-deep}"
+  todo-mark:
+    backgroundColor: "{colors.todo-bg}"
+    textColor: "{colors.todo-ink}"
+    rounded: "4px"
 ---
 
-# Design System: Fitness City
+# Design System: Fitness City — прототип v2
+
+<!-- Записано по собранному прототипу (index.html, css/proto.css, js/app.js) — он и есть главная страница сайта в корне репозитория. Ревизия 4 от 13.12.2026 — визуал на настоящих фото зала: первый экран на фото с панорамными окнами и видом на горы под тёплой вуалью, нарисованные сцены и подписи «временный визуал» убраны со всего прототипа; где своих фото нет — цвет контура, фактура и тонкий линейный знак. -->
 
 ## Overview
 
-**Creative North Star: "The Examination Room"**
+**Creative North Star: «Карта терренкура в тёплом свете»**
 
-Fitness that starts with an examination. The system reads as a calm, licensed center rather than a gym: a cool clinical white ground, ink-navy text, hairline rules between facts, and generous air between sections. Information and structure speak in brand blue; only actions speak in brand red. The brand's blue-to-red diagonal gradient survives from the existing identity, but as a whole-section field that the visitor passes through, never as decoration on type or small parts.
+Первый визит подаётся как маршрут — связаться, прийти на бесплатную субботнюю оценку, уйти в свой контур, — а не как продажа абонемента. Но маршрут рассказан типографикой, а не инфографикой: строчные цифры, тонкие линии, оценка на спокойной глиняной карточке. Система отказывается и от шаблона спортзала (мускулистый герой, абонементы первым экраном), и от шаблона клиники (стоковые врачи, плитки с иконками, стерильный бело-голубой), и от «презентационных» кружков с цифрами и пунктиров.
 
-The page opens on a real hall photograph under a deep ink-navy overlay, with the real running-figure logo on a white floating plate. Everything below is quiet: soft rounded containers (18px), pill-shaped controls, two self-hosted Cyrillic faces, and motion limited to hover easing plus one authored moment, the diagnostics route drawing itself once.
+Плотность спокойная, воздушная, но не плоская: тёплая слоновая кость `ground` с едва заметной бумажной фактурой, тёплые белые панели на мягкой тени покоя, тонкие линии вместо коробок. Три цветовых контура владеют целыми секциями: зелень Машука — медицина по лицензии, глиняная терракота — фитнес и дети 5+ (и единственный цвет действий), вересковая слива — немедицинский уход. Глубокое графитовое поле закрывает страницу. Типографика: лёгкая и плотная Geologica для заголовков, Onest для текста.
 
-The system rejects the gym template (muscle imagery, membership-card grids, hype colour) and the generic clinic template (stock doctors, icon tiles).
+Визуал построен на настоящих фото зала в Пятигорске (от заказчика): первый экран — кадр с панорамными окнами, дневным светом, человеком у тренажёра и видом на горы, фото растворяется в тёплой светлой вуали под текстом. Нарисованных сцен-иллюстраций и подписей «временный визуал» нет. Где своих фото пока нет (медицина, дети, уход), работают цвет контура, бумажная фактура и крупный тонкий линейный знак контура — без подписей и без чужих стоковых фото других клубов.
+
+Главная читается за секунды: у каждого блока — короткий заголовок и одна строка-акцент, подробности живут на страницах разделов. Фото зала держат первый экран, развилку и блок фитнеса; между ними ритм дают цветные поля контуров (зелёная оценка, медицина с карточкой лицензии, сливовый уход со знаком «круги на воде»), чтобы ни один участок не превращался в «простыню».
 
 **Key Characteristics:**
-- Cool clinical ground (#F4F6FA) with ink-navy text (#0E1A2E), never pure black on white.
-- Blue for information and structure, red only for actions.
-- Gradient only as a full-bleed section field.
-- Pill controls, 18px containers, 12px inputs.
-- Hairline-ruled lists instead of boxed cards for facts, FAQ, hours.
-- Soft navy-tinted ambient shadows, negative spread; no hard shadows.
-- One authored motion; every other movement is a 0.3-0.6s hover ease.
+- Шаги первого визита — строчные цифры и тонкие линии; оценка — на глиняной карточке. Никаких кружков и пунктира.
+- Заголовок и одна строка-акцент вместо абзацев; длинные высказывания остаются в соцсетях.
+- Цвет означает контур; терракотовая заливка означает действие.
+- Тёплая глубина: слоновая кость, фактура около 5%, панели на мягкой тени покоя.
+- Настоящие фото зала; где фото нет — цветное поле контура с крупным тонким знаком, без подписей «временный визуал».
+- Пилюли для элементов управления, 20px скругление контейнеров, 28px у фото, плакатов и карточек развилки.
+- Честные пометки: «уточняется» для фактов, заштрихованные рамки — только для документов, карты и фото входа.
+- Одно авторское движение: фото первого экрана мягко оседает.
 
 ## Colors
 
-A restrained two-brand-colour clinical palette on cool neutrals, with the brand gradient held back for whole sections.
+Тёплая благородная палитра: слоновая кость и графитово-синий как основа, три приглушённых контурных цвета, у каждого свои поле, линия и глубокий оттенок для текста. Поверхности несут лёгкую бумажную фактуру `--grain` (фрактальный шум SVG, около 5%): на фоне страницы, на полях контуров, в плакатах и цветных карточках развилки.
 
 ### Primary
-- **Licence Blue** (#24489E): links, focus rings, route line and step circles, FAQ hover, the current-day row in opening hours, contact icons, tag text, the diagnostics tile. Carries information and structure.
-- **Clinic Blue Wash** (#E8EEF9): tag and nav-hover backgrounds, trainer portrait placeholders. Always paired with Licence Blue text.
+- **Глиняная терракота** (`act`): единственный цвет действий — главные кнопки, нижняя кнопка мобильной панели, кнопка «Выбрать субботу» на карточке шага 2, ссылки-действия в «цена уточняется». Наведение темнеет до `act-hover`; на тёмном поле действие-текст светлеет до `act-on-night`.
+- **Терракотовые производные** (`act-soft`, `fit-deep`, `fit-line`): поле фитнес-контура, текст фитнес-меток и ссылок, линии списков направлений.
 
 ### Secondary
-- **Action Red** (#C42A30): primary buttons, header phone pill, the mobile action bar's main button, the final route step (the visit itself), consent checkbox accent. Hover deepens to **Pressed Red** (#A62026).
+- **Зелень Машука** (`med`, `med-deep`): медицинский контур — точки, метки «Медицинская услуга», строка лицензии, предупреждение о противопоказаниях. `med-deep` — также тёмное поле стартовой оценки и ведущей новости.
+- **Медицинские поля** (`med-field`, `med-line`, `med-accent`, `on-med`, `on-med-2`): светлое поле секции медицины и её линии; на тёмно-зелёном поле — светлый текст и мятный акцент ключевой фразы.
 
 ### Tertiary
-- **Brand Field** (linear-gradient 118deg, #1C3D8F 0%, #46408A 48%, #A42A3E 100%): the full background of the approach band and the closing booking band. White text on it.
+- **Вересковая слива** (`care`, `care-deep`, `care-field`, `care-line`): немедицинский контур ухода и образа жизни; поле секции ухода, метки, пометка «не медицинская услуга».
+- **Охра** (`kids`, `kids-field`, `kids-plate`): детский акцент — точка, фон слота детских секций в расписании, песочно-охристое поле детской карточки развилки (`kids-plate` #EEDBB4) и знак «отскок мяча». Детский раздел в остальном живёт внутри терракотового фитнес-контура.
+- **Плотное поле ухода** (`care-plate` #E9D6D9): пыльно-розовое поле карточки «Время для себя».
 
 ### Neutral
-- **Ink Navy** (#0E1A2E): body text, headings, footer background, focus border on field inputs.
-- **Slate Ink** (#3B4862): secondary text, measures, descriptions, metadata.
-- **Clinical Ground** (#F4F6FA): page background.
-- **Paper** (#FFFFFF): header plate, panels, reviews band, inputs, outline buttons, logo plates.
-- **Hairline** (#DCE2EC): 1px rules between list items, outline button borders, route track.
-- **Overlay Navy** (#0A1222): hero base and the rgba overlay stack over the hall photo and photo tiles.
+- **Тёплая слоновая кость** (`ground`): земля страницы, фон шапки и мобильной панели; в герое — с мягким тёплым светом сверху.
+- **Тёплая белая панель** (`paper`): карточки, тарифы, специалисты, чипы.
+- **Песок** (`sand`): подложка фото и заштрихованных портретов, фон чата.
+- **Линии** (`line`, `line-soft`): все разделители, рамки карточек и полей.
+- **Графитовые чернила** (`ink`, `ink-2`, `ink-3`): основной текст, вторичный текст и подписи, третичные метаданные и цифры шагов.
+- **Графитовая ночь** (`night`, `on-night`, `on-night-2`, `night-line`): плашка анонса, подвал, шапка демо-чата, тост.
+- **Метка «уточняется»** (`todo-bg`, `todo-ink`): факты, которых заказчик ещё не дал.
+- **Звезда** (`gold`): только звёзды рейтинга.
 
 ### Named Rules
-**The Red Means Act Rule.** Red appears only on something the visitor can press to book, call or write (and on the final route step, which is the visit). Never on headings, icons, borders or information.
+**The One Action Colour Rule.** Сплошная терракотовая заливка — это действие. Никакой другой оттенок не красит кнопки; на одном экране одна главная терракотовая кнопка на смысловой блок, остальные действия — контурные (`ghost`).
 
-**The Field Rule.** The blue-to-red gradient fills an entire section edge to edge. Never on text, buttons, cards, borders or small parts. On a field, the primary button inverts to white with red text so the action stays legible against the red end.
+**The Contour Field Rule.** Контур владеет целой секцией через своё поле (`med-field`, `act-soft`, `care-field`, `med-deep`). Внутри секции другие контуры появляются только точкой или меткой, никогда полем.
+
+**The Night Closes Rule.** Графитовая ночь — рамка страницы: тонкая плашка сверху и подвал снизу (плюс шапка чата и тост). Посреди страницы тёмное поле бывает только зелёным (`med-deep`) — это оценка.
 
 ## Typography
 
-**Display Font:** Geologica (with Segoe UI, system-ui), self-hosted variable 300-700, Cyrillic and Latin subsets.
-**Body Font:** Onest (with Segoe UI, system-ui), self-hosted variable 400-700, Cyrillic and Latin subsets.
+**Display Font:** Geologica (вариативная 300–700, с Onest и system-ui)
+**Body Font:** Onest (вариативная 400–700, с system-ui, Segoe UI, Roboto)
 
-**Character:** Geologica gives headings a firm, slightly technical geometry with tight negative tracking; Onest keeps running Russian text open and calm at 1.6 line height.
+**Character:** Geologica в лёгких весах (320–470) с плотным отрицательным трекингом даёт спокойный, «картографический» голос без напора; Onest ровная и разборчивая для кириллицы. Шрифты лежат локально (woff2, наборы cyrillic / cyrillic-ext / latin / latin-ext).
 
 ### Hierarchy
-- **Display** (600, clamp 3.25-6rem, 0.98, -0.04em): the hero brand line only.
-- **Display Sub** (300, clamp 1.5-2.375rem, -0.02em): the light line under the hero brand line.
-- **Headline** (600, clamp 2-3.25rem, 1.08, -0.03em): section h2, balanced wrap.
-- **Title** (600, clamp 1.375-1.75rem, 1.2, -0.02em): fact terms, tile titles, state panel headings.
-- **Title Small** (500-600, 1.125rem): FAQ questions, trainer names, route numbers.
-- **Body** (400, 1.0625rem desktop / 1rem under 760px, 1.6): running text; measures capped at 62ch in Slate Ink.
-- **Label** (600, 0.9375rem): buttons (1rem), nav, form labels, link rows. Sentence case.
+- **Display** (330, clamp 2.5–4.75rem, 1.02, −0.035em): H1 главной; на внутренних страницах — `display-page` до 4rem. Ширина H1 героя ≈15.5ch, `text-wrap: balance`. На ≤760px — 2.05rem, три строки.
+- **Headline** (380, clamp 1.9–2.85rem, 1.06, −0.03em): заголовки секций; уменьшенный вариант до 2rem.
+- **Title** (460, 1.3rem, 1.2, −0.015em): заголовки принципов и карточек; родственные стили шагов первого визита, услуг, имён специалистов, вопросов FAQ держатся в диапазоне 410–470 и 1.12–1.75rem.
+- **Figure** (380, 2rem, 1, табличные цифры): цены тарифов, время слотов (1.4rem), номер дня в выборе субботы (1.6rem), рейтинг (300, до 4.75rem). Все числа — `tabular-nums`.
+- **Lead** (400, clamp 1.08–1.25rem, 1.55, `ink-2`, ≤60ch): подзаголовок героя и страниц.
+- **Body** (400, 17px, 1.6): текст; абзацы ограничены 46–70ch.
+- **Label** (600, 0.875rem): метки, статусы, подписи заглушек, кнопки (600, 1rem).
 
 ### Named Rules
-**The Sentence Case Rule.** No uppercase labels, no kickers or eyebrows above headings. The only uppercase text is the legally required medical warning in the footer.
+**The Light Display Rule.** Заголовки Geologica не тяжелее 470; вес создаёт размер и трекинг, а не жирность. Жирный 600 — только у Onest в элементах управления и метках.
+
+**The Sentence Case Rule.** Никакого капслока и надстрочных «киккеров» над заголовками: контекст секции дают заголовок и боковая подводка `section-head__aside`.
+
+**The Two-Second Rule.** Любой блок главной считывается за пару секунд: заголовок в два-четыре слова («Спина и суставы», «В своём темпе», «Для детей») и одна строка-акцент. Подводка секции — одна фраза. Списки, абзацы и длинные цитаты — на страницах разделов. Отдельного блока лозунгов и подписи владелицы на главной нет. Формулировки первого экрана и развилки утверждены заказчиком — менять только по согласованию. Два заголовка на одной странице не начинаются одним глаголом.
 
 ## Layout
 
-Centred container of 1200px with a fluid gutter (clamp 16-40px). Sections breathe with clamp(72px, 10vw, 136px) vertical padding. Most sections are asymmetric two-column grids (roughly 1.05fr / 1fr up to 0.8fr / 1.2fr) with a large fluid gap (clamp 32-104px), collapsing to one column at 1080px. Section heads stack heading and measure with an 18px gap, and sit clamp(36-56px) above content.
+Контейнер `wrap` 1240px плюс боковые поля `gutter` (20–48px). Ритм секций `section` (72–128px), плотный вариант `section-tight` (56–88px); героя и шапки страниц — свои отступы. Шапка липкая, 76px (66px на ≤640px), с тонкой линией и мягкой тенью только после прокрутки.
 
-The directions grid is a six-column template with two large photo tiles over three smaller ones, collapsing to a single column at 760px. The trainer strip is a horizontal scroll-snap row aligned to the container edge. Under 760px a fixed bottom action bar (call, WhatsApp, booking) appears, respecting the safe-area inset, and the footer pads to clear it. Breakpoints: 1080px (nav into menu, grids to one column) and 760px (mobile).
+Заголовок секции — сетка 6fr/5fr: слева заголовок, справа подводка или ссылка «все». Герой на десктопе (≥1200px): колонка текста `min(580px, 44vw)` на тёплой слоновой кости — бренд «Fitness City» (до 6rem), «Спорт и медицина» цветами контуров (fit-deep / med), строка описания, строка доверия через «·», три шага (связаться → оценка → «Выберите раздел» со стрелкой вниз к развилке) и строка лицензии; фото зала начинается на 40px внутри колонки и идёт до правого края экрана на всю высоту героя (660–880px). Левый край фото растворяется маской за ~150px, низ — за последние 30%: текст всегда лежит на светлой вуали, контраст 5.6–12.7:1. Кадр масштабирован по высоте (окна, гора и человек у тренажёра крупно), светлая стена у края кадра срезана. Поверх фото ничего не лежит. Типовые сетки: развилка — четыре карточки с картинкой на 12 колонок (7 + 5, затем 5 + 7); развилка — фото зала 7 + тёмно-зелёная медицина 5, затем дети 5 + уход 7; медицина на главной — 7/5 (список слева, карточка лицензии справа), фитнес — 7/5 (фото слева, список справа), уход — 5/7 (заголовок слева, список справа, знак контура фоном секции). Ближайшие занятия — четыре карточки в ряд; новости — 1.35/1/1, текстовые карточки; команда — 4/8 (карточка медработников и тренеры в две колонки). Двухколоночные split 5/7, 6/5, 4/8 — для отзывов, FAQ, контактов. Ничего не выходит за ширину контейнера.
+
+Точки перестройки (из кода): 1399 (телефон в шапке сворачивается в круглую кнопку), 1279 (тарифы 5→3), 1199 (навигация уходит в бургер; герой — фото полосой сверху 300–500px, растворяется вниз, текст под ним), 1099 (оценка, неделя, ближайшие занятия, тренеры — по 2 колонки), 900 (развилка — 2 колонки; все двухколоночные сетки в одну колонку; знаки секций уходят в угол и бледнеют; плакаты 16:9), 760 (мобильная панель действий внизу; фото героя `150px + 48vw` с приближением на окна и гору; шаг 1 — круглые кнопки-иконки), 640 (развилка, новости, подвал, неделя, тренеры — в одну колонку; ближайшие занятия остаются 2×2).
+
+**The Photo-First Phone Rule.** На телефоне (390×844) первый экран — фото зала с окнами и горой, бренд, «Спорт и медицина», строка описания и строка доверия; действия («Позвонить», «WhatsApp», «Оценка») всегда в нижней панели, шаги первого визита идут сразу следом. Всё лишнее на ≤760px скрывается, а не сжимается.
+
+**The Real Photo Rule.** Только свои фото центра. Нарисованные сцены, чужие фото других клубов и подписи «временный визуал» не используются. Где своего фото нет, ставится цветное поле контура с фактурой и крупным тонким знаком контура (`.mark`), а в режиме «Пояснения» — что снять. Светлый текст на фото — только поверх тёплого затемнения снизу (контраст фона ≥10:1 под заголовком).
 
 ## Elevation & Depth
 
-Mostly flat tonal layering: paper on ground, ruled lists, and white panels on the gradient field. Shadows are soft, navy-tinted, with large negative spread, so they read as ambient lift rather than outline.
+Глубина тёплая и мягкая: поля контуров с фактурой, тёплые белые панели на тени покоя, фото первого экрана, которое растворяется в тоне страницы, мягкое золотистое сияние окон поверх кадра (`soft-light`).
 
 ### Shadow Vocabulary
-- **Plate lift** (`0 10px 30px -14px rgba(10,18,34,0.45)`): the floating header plate; on scroll it gains a 1px Hairline ring.
-- **Button lift** (`0 10px 22px -12px rgba(6,12,30,0.55)`): primary red buttons.
-- **Panel on field** (`0 30px 60px -30px rgba(6,12,30,0.6)`): white panels sitting on a gradient field (state panel, contact card).
-- **Hover lift** (`0 18px 40px -18px rgba(14,26,46,0.28)`): direction tiles on hover, with a 4px rise.
+- **Покой** (`--shadow-rest: 0 1px 2px rgba(27, 38, 49, 0.04), 0 14px 32px -22px rgba(27, 38, 49, 0.24)`): карточки развилки, ближайшие занятия, тарифы, новости, карточка медработников, карточки специалистов, плакаты, карточка лицензии.
+- **Подъём** (`box-shadow: 0 18px 38px -24px rgba(24, 34, 46, 0.34)`): наведение на карточки развилки (вместе со сдвигом −2…−3px); светлая карточка результата.
+- **Парение** (`box-shadow: 0 28px 56px -26px rgba(24, 34, 46, 0.45), 0 3px 8px -3px rgba(24, 34, 46, 0.14)`): демо-чат, тост.
+- **Шапка после прокрутки** (`box-shadow: 0 10px 24px -22px rgba(24, 34, 46, 0.4)`) вместе с линией `line`.
 
 ### Named Rules
-**The Ambient Only Rule.** Every shadow is blurred, navy-tinted and negatively spread. No hard offset shadows, no black shadows.
+**The Soft-Rest Rule.** Панели лежат на мягкой тени покоя со смещением вниз; при наведении — подъём. Кнопки не получают ни тени, ни свечения: наведение меняет только цвет. Никаких нулевых цветных ореолов и жёстких смещённых теней.
 
 ## Shapes
 
-Three radii: pills (999px) for every control, nav link, tag and the header plate; soft containers (18px) for panels, tiles, media and cards; tighter fields (12px) for inputs and the footer logo plate. Circles (50%) for round controls and route step numbers. Borders are 1px Hairline rules for lists and 1.5px for outline controls.
+Мягкая, но не детская геометрия. Контейнеры — 20px (`md`): карточки ближайших занятий и новостей, тарифы, специалисты, панель выбора субботы, карточка шага 2. Мелкие плашки, заглушки, уведомления, таблицы — 12px (`sm`). Фото-рамка внутренних страниц — 28px (`lg`). Карточки развилки, плакаты, карточка лицензии, карточка медработников — 28px (`lg`). Все элементы управления — пилюли (`pill`): кнопки, чипы, метки, статусы, селект; круглые стрелки 42px — у карточек развилки и строк услуг. Исключения из кода: чипы суббот и кнопки мобильной панели 14px, демо-чат 22px.
+
+Линии: 1px сплошные — структура и разделители шагов; пунктирная рамка — только «ещё нет» (документы, поля для заполнения, недоступная суббота, заглушка новости). Пунктирных линий-маршрутов и круглых маркеров с цифрами в системе нет: номер шага — строчная цифра Onest 500 в `ink-3` слева от названия. Заштриховка 135° с шагом 13px — заглушка документа, карты, фото входа и портрета специалиста. Фото и плакаты — радиус 28px (`lg`); фото в карточке развилки без своего радиуса — его обрезает карточка. Знаки контуров — тонкая линия 1.3px (не масштабируется), обрезаются краем карточки или секции.
 
 ## Components
 
 ### Buttons
-- **Shape:** full pill (999px), 52px minimum height, 24px side padding, 10px icon gap.
-- **Primary:** Action Red with white label and button lift; hover to Pressed Red; active presses down 1px.
-- **On a field:** primary inverts to white with red label; hover to Ink Navy with white label.
-- **Ghost (on photo):** white label, 55% white border, translucent navy fill; hover fills white with ink label.
-- **Outline (on light):** paper fill, Hairline border, ink label; hover turns border and label Licence Blue.
-- **Round:** 48px circle, paper fill, Hairline border; same blue hover.
-- **Transitions:** 0.35s on `cubic-bezier(0.16, 1, 0.3, 1)`.
+Уверенные и тихие: пилюли без теней.
+- **Shape:** пилюля (999px), высота 50px, малая 42px.
+- **Действие:** заливка `act`, белый текст Onest 600 1rem, поля 0 1.35rem, иконка 1.15em справа.
+- **Hover / Focus:** заливка `act-hover`; нажатие сдвигает на 1px вниз; фокус — контур 2px `ink` со смещением 3px (на тёмных полях — `on-night`).
+- **Ghost:** прозрачная, рамка графит 24%, наведение — рамка `ink` и подложка 4%. На тёмных полях — светлый вариант `btn--on-dark`.
+- **Ссылка со стрелкой:** Onest 600, стрелка уезжает на 4px вправо при наведении.
+- **Круглая иконка:** 44px, рамка графит 20% (WhatsApp, бургер, свёрнутый телефон).
 
 ### Chips
-- **Tags:** Blue Wash fill, Licence Blue text, pill, 0.8125rem. On the hero photo, tags are outlined in 22% white.
-- **State selector:** pill toggles on the field, translucent white with 35% white border; selected state is solid white with ink text. This is the signature interaction.
+- **Style:** белая пилюля 44px, рамка `line`, текст `ink-2` 600; счётчик приглушён.
+- **State:** выбранный чип и сегмент — графитовая заливка `ink` со светлым текстом. Фильтры никогда не используют терракоту.
+
+### Tags & Statuses
+- **Контурная метка:** пилюля 30px, тонированный фон контура 12–13%, точка 7px, текст глубокого оттенка (`med-deep` / `fit-deep` / `care-deep`). Внутри карточек развилки лежит на белом.
+- **Статус:** пилюля 26px — «скоро/частично» тёплый, «есть» зелёный, «уточняется» серый.
+- **Метка «уточняется»** (`.todo`): жёлто-охристая подложка `todo-bg`, текст `todo-ink`, радиус 4px, прямо в строке.
 
 ### Cards / Containers
-- **Corner Style:** 18px.
-- **Background:** Paper on ground or on field.
-- **Shadow Strategy:** panel-on-field shadow only when on a gradient field; on ground, a Hairline border instead.
-- **Internal Padding:** clamp(24-44px).
+- **Corner Style:** 20px.
+- **Background:** `paper` на слоновой кости, тень покоя; на белой секции новости меняются на `ground`.
+- **Shadow Strategy:** плоские; подъём только у карточек-ссылок (см. Elevation).
+- **Border:** 1px `line`; медицинские специалисты — `med-line`.
+- **Internal Padding:** 20–30px у карточек развилки и новостей, 1.25–1.35rem у тарифов.
+- **Карточки развилки** (`.fork-card`): текст прижат к низу — заголовок Geologica 400 до 2.85rem, одна строка-акцент, метка контура и круглая стрелка 42px, которая уезжает при наведении; вся карточка — одна ссылка. «В своём темпе» — фото просторного зала на всю карточку, снизу тёплое затемнение и мягкая тень текста, светлый текст. «Спина и суставы» — `med-deep` со светлым текстом и знаком «амплитуда сустава». «Для детей» — `kids-plate` со знаком «отскок мяча». «Время для себя» — `care-plate` со знаком «круги на воде». Ряд 1 — 440–560px, ряд 2 — 270–330px.
+- **Карточка лицензии** (`.license-card`): `med-deep` с фактурой и внутренней рамкой 1px (документ), метка «Медицинская лицензия», номер Geologica 360 в одну строку табличными цифрами, дата и перечень услуг, внизу ссылка «Сведения о медорганизации».
+- **Новости:** текстовые карточки — заголовок, одна строка, ссылка-действие; ведущая новость — на `med-deep`, светлый текст.
+- **Карточка специалиста** (страница «Специалисты»): заштрихованный портрет 5:4 с инициалами, имя Geologica 470, теги-пилюли на `ground`, раскрывающаяся квалификация.
 
 ### Inputs / Fields
-- **Style:** white fill, 2px transparent border, 12px radius, 56px height, 18px padding; sit on the booking field.
-- **Focus:** border turns Ink Navy with a 4px 40% white halo.
-- **Error:** border #FFB3B5 with soft pink halo; message in #FFE1E2, readable on the field.
+- **Селект:** белая пилюля 44px, рамка `line`, своя стрелка; наведение — рамка `ink-3`.
+- Форм ввода нет по замыслу: запись только по телефону и в WhatsApp.
 
 ### Navigation
-- **Header plate:** white (96%) floating pill fixed 14px from the top, holding logo, links and the red phone pill. Links are pill-shaped; hover fills Blue Wash with blue text. Under 1080px links move into a dropdown white panel (24px radius); under 760px the phone collapses to a 46px round icon.
-- **Mobile action bar:** fixed bottom strip, white 97%, three 50px buttons on 14px radius; call and WhatsApp on Ground, booking on Action Red.
+- **Шапка:** логотип 42px, восемь ссылок Onest 500 0.95rem `ink-2`; активная ссылка — `ink` и точка 6px снизу цвета её контура (медицина зелёная, фитнес и дети терракотовые, уход сливовый, прочие графит). Справа телефон, WhatsApp, малая терракотовая «Стартовая оценка».
+- **≤1199px:** бургер; полноэкранная панель на слоновой кости со ссылками Geologica 1.3rem, точками контуров и телефоном.
+- **≤760px:** снизу фиксированная панель из трёх кнопок (звонок, WhatsApp, терракотовая оценка), 50px, радиус 14px; кнопки WhatsApp и «Стартовая оценка» в шапке скрываются.
+- **Плашка анонса:** тонкая графитовая полоса 44px с зелёной точкой и подчёркнутой ссылкой, закрывается крестиком.
 
-### Ruled Lists
-Facts, FAQ, opening hours and document rows are separated by 1px Hairline rules top and bottom, no boxes. FAQ uses a drawn chevron that rotates on open; the current day in hours turns Licence Blue, bold.
+### Первый визит (сигнатурный компонент)
+Список `ol.path` в левой колонке героя, под строкой доверия. Три шага разделены линиями 1px `line`; номер — строчная цифра `path__n` (Onest 500, 0.88rem, `ink-3`) слева от названия (Geologica 460, 1.14rem). 1 — «Позвоните или напишите», справа две ghost-кнопки. 2 — «Бесплатная оценка тела» на глиняной карточке (`act-soft`, радиус 20px, рамка терракоты 20%): «По субботам в 12:00», без конкретных дат, и главная кнопка «Выбрать субботу». 3 — «Выберите раздел»: круглая кнопка со стрелкой вниз ведёт к развилке (разделы в шагах не дублируются). На ≤760px кнопки шага 1 — круглые иконки 44px. Кружков, пунктира и «станций» нет.
 
-### Diagnostics Route
-Four steps on a 2px Hairline track. On first scroll into view, a Licence Blue line draws across (1.8s, scaleX; vertical scaleY on mobile), and step circles fill blue in 0.35s staggers; the fourth fills Action Red. With reduced motion, or without IntersectionObserver, the route renders already drawn. This is the system's one authored motion.
+**Движение:** единственное авторское — фото героя мягко «оседает» (`scale: 1.045` → `1`, 1.8s, `--ease`). Всё видно с первого кадра; при `prefers-reduced-motion` движения нет. Прочее движение — тихое: смена страницы 0.5s, наведение на `--ease` (`cubic-bezier(0.16, 1, 0.3, 1)`).
+
+### Фото первого экрана
+`.hero__media` — настоящий кадр кардиозоны: панорамные окна, гора, человек у тренажёра. На ≥1200px фото справа на всю высоту героя, масштаб по высоте (`height: 218%`, `top: -58%`), сдвиг влево на ширину светлой стены кадра; две маски (`mask-composite: intersect`): левый край растворяется за ~150px, низ — в последних 30%. Поверх — мягкий золотистый свет окон (`soft-light`) и лёгкое осветление кадра (`brightness 1.1`, `contrast .93`), чтобы холодный дневной снимок стал тёплым. На ≤1199px фото — полоса сверху, растворяется вниз в тон страницы; на ≤760px кадр приближен к окнам и горе.
+
+### Знаки контуров и плакаты
+Тонкие линейные знаки в спрайте (`symbol#m-*`, 400×400, линия 1.3px не масштабируется, `overflow: visible`), цвет — `currentColor` контура: **m-joint** — амплитуда сустава (дуги из точки опоры, радиус, шкала; медицина и ЛФК), **m-wave** — плавные волны (массаж), **m-field** — волны от источника (физиотерапия), **m-bounce** — отскок мяча (дети), **m-ripple** — круги на воде (уход), **m-ribbon** — лента (танцы). Где стоят: в цветных карточках развилки; фоном секций `.has-mark` (герои страниц «Медицина», «Детям», «Уход», уход на главной); в плакатах `.poster` (`med-deep`, 4:3, на ≤900px 16:9) у услуг ЛФК, массажа и физиотерапии; в тёмной обложке промо-ролика танцев (`poster--night`, 16:9, кнопка воспроизведения, подпись «Промо-ролик с занятия»).
+
+### Выбор субботы (сигнатурное взаимодействие)
+Панель на тёмно-зелёном поле: сегмент «для себя / для ребёнка», пять чипов суббот (день Geologica 1.6rem + месяц), выбранный — светлая заливка `on-med` с текстом `med-deep`. Выбор переписывает готовое сообщение WhatsApp, которое видно цитатой под кнопкой. Нерабочие субботы не показываются, без оговорок. На главной (`data-dates="off"`) — без конкретных дат: только «для кого» и кнопки записи; даты — на странице оценки.
+
+### Шаги и карточка результата
+Нумерованные шаги (`.steps`: как проходит оценка, как проходят занятия) — той же грамматикой, что первый визит: строчная цифра и линия 1px, вертикально или в ряд по четыре; на тёмном поле линия светлая, цифра `on-med-2`. Карточка результата оценки — белая на тёмном поле, строки с разделителями и пунктирными полями «заполняется на оценке».
+
+### Списки услуг на главной
+`ul.svc-list` (медицина — `--med`, уход — `--care`): строки на линиях своего контура — название Geologica 440 до 1.55rem, одна строка-акцент `ink-2`, справа круглая стрелка 42px на `paper`; вся строка — ссылка в раздел. У медицины под списком одна общая кнопка «Записаться», короткое «Цены уточняются» и полоса противопоказаний. Подробные строки с ценами и ссылками «позвонить / написать» — на страницах «Медицина» и «Цены» (цена Geologica 420 табличными цифрами; пустая цена — «уточняется» с текстовыми ссылками терракотой; дата обновления — плашка `price-stamp`).
+
+### Ближайшие занятия
+`ol.next-slots` на главной — четыре ближайших занятия начиная с этой минуты (сегодня, завтра, дальше по дням), поэтому блок полон в любой день недели. Карточка `slot-card` на `paper` с тенью покоя: «Сегодня / Завтра / день недели», время Geologica 360 до 2.6rem табличными цифрами, название с точкой контура, тренер, метка «Сплит-группа» или «Бесплатно», ghost-кнопка «Записаться» с готовым сообщением WhatsApp. Вся неделя с фильтром по направлениям — на странице «Расписание».
+
+### Команда на главной
+Компактное знакомство без раскрытых карточек: слева карточка `team-med` на `med-field` — «Медицинские услуги ведут медработники центра», две строки «Медработник центра» с направлениями (что имена уточняются, видно только в режиме «Пояснения», класс `notes-only`) и ссылка на фильтр медработников. Справа `team-list` — шесть тренеров разных направлений строками «аватар-инициалы, имя, одна строка» на линиях; список начинается вровень с верхом карточки и делит её высоту на ровные строки. В подводке секции — «В команде 14 специалистов» и ссылка «Вся команда». Образование, опыт, фильтры — на странице «Специалисты».
+
+### Юридические элементы (обязательные)
+- **Предупреждение о противопоказаниях:** полоса `disclaimer` (радиус 12px, белая 60%, рамка `med-line`, текст `med-deep` 600) рядом с медуслугами; в подвале — крупная плашка `footer-warning` в светлой рамке.
+- **Строка лицензии:** `license-line` в `med-deep` с номером и датой; на главной — строка `hero__license` под шагами первого экрана и карточка лицензии в секции медицины.
+- **Немедицинский контур помечен:** `notice` и `meta-row__text--care` в `care-deep` на странице ухода, `care-split__note` — в секции ухода на главной.
+- **Отзывы** — только текст и подпись с источником, без историй излечения; компонент не имеет слота для фото «до/после».
+
+### Заглушки
+Заштрихованная рамка (135°, шаг 13px) с белой пилюлей «Заглушка» и подписью — только там, где иллюстрация ввела бы в заблуждение: документы, карта, фото входа, портреты специалистов. Где нет фото помещений и занятий — поле контура со знаком (см. выше), не заглушка. Демо-расписание и демо-новости подписаны как демо (`demo-note`, `badge-real`).
+
+### Только для прототипа (не компоненты сайта)
+- **Переключатель «Пояснения»:** на десктопе — круглая кнопка в правом нижнем углу с раскрывающейся подписью, включённая — жёлтая `#FFE58F`; на ≤760px — пунктирная пилюля в меню бургера.
+- **Жёлтые выноски `.note`:** появляются только при включённых пояснениях, рассказывают заказчику замысел секции.
+- **Демо-чат и карточка звонка:** всплывающее окно, имитирующее WhatsApp (пузырь, ссылка wa.me), и экран номера. Ничего не отправляет и не набирает.
+
+При переносе в рабочий сайт эти три элемента удаляются; их жёлтые цвета в палитру сайта не входят.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep red for actions only: book, call, write.
-- **Do** use the gradient as an entire section field, with white text and white panels on it.
-- **Do** separate lists of facts with 1px Hairline rules rather than boxing each item.
-- **Do** use pills for controls and 18px corners for containers.
-- **Do** keep motion to hover easing on `cubic-bezier(0.16, 1, 0.3, 1)` plus the route draw, and honour `prefers-reduced-motion` by collapsing durations.
-- **Do** place the real logo on a white plate, both in the header and the footer.
+- **Do** красить сплошной терракотой (`act`) только действия и держать одну главную кнопку на смысловой блок.
+- **Do** отдавать контуру целую секцию его полем с фактурой `--grain` и помечать контур точкой и меткой, а не новым цветом.
+- **Do** класть панели на мягкую тень покоя и тонкую линию, а не на жирные рамки.
+- **Do** рассказывать последовательности строчной цифрой и тонкой линией.
+- **Do** строить визуал на своих фото зала (свет из окон, горы); там, где фото ещё нет, — поле контура, фактура и крупный тонкий знак контура.
+- **Do** брать утверждённые формулировки дословно: «Fitness City», «Спорт и медицина», «Эффективные тренировки, восстановление и укрепление здоровья», «Выберите раздел», «Даём понятные рекомендации, с чего начать».
+- **Do** держать каждый блок главной в формате «короткий заголовок + одна строка-акцент»; подробности — на страницах разделов.
+- **Do** держать фото зала в первом экране, развилке и блоке фитнеса, а между ними чередовать цветные поля контуров.
+- **Do** ставить строку лицензии и предупреждение о противопоказаниях рядом с каждой медицинской услугой.
+- **Do** набирать числа табличными цифрами, заголовки — Geologica не тяжелее 470.
+- **Do** уважать `prefers-reduced-motion`: фото стоит на месте.
 
 ### Don't:
-- **Don't** put the gradient on text, buttons, cards or borders.
-- **Don't** use red for headings, icons or informational emphasis.
-- **Don't** add kickers or eyebrows above headings, or uppercase labels (the footer medical warning is the sole legal exception).
-- **Don't** use hard offset or black shadows.
-- **Don't** ship the yellow dashed prototype markers; they are build-time placeholders, not part of the system, and must be removed before launch.
+- **Don't** рисовать кружки с цифрами и пунктирные линии маршрута.
+- **Don't** рисовать мультяшные сцены с предметами («лесенки, коврики, горшочки»), ставить чужие фото других клубов и подписи «временный визуал».
+- **Don't** добавлять тень или свечение под кнопки; наведение меняет только цвет.
+- **Don't** выпускать ленты карточек за край контейнера.
+- **Don't** класть карточки и плашки поверх фото первого экрана и ставить текст на фото без вуали или затемнения; не давать знаку контура пересекать заголовок.
+- **Don't** ставить на главную длинные цитаты, абзацы и раскрытые карточки специалистов; не повторять одну и ту же фразу (цена, призыв) в каждой строке списка.
+- **Don't** красить фильтры, вкладки и выбранные чипы терракотой: выбранное состояние — графит `ink`.
+- **Don't** смешивать медицину и уход в одном поле или одной метке; уход всегда помечен как немедицинский.
+- **Don't** ставить капслок-надзаголовки («киккеры») над заголовками секций.
+- **Don't** писать штампами («эффективные методики», «здоровье — инвестиция», «начните путь к здоровью»); утверждённые заказчиком строки не переписывать.
+- **Don't** подменять иллюстрацией документы, карту или фото входа; не публиковать отзывы об излечении и обещания результата.
+- **Don't** добавлять второе авторское движение: всё, кроме оседания фото героя, — тихое наведение.
+- **Don't** переносить в сайт элементы прототипа: «Пояснения», жёлтые выноски, демо-чат.
+- **Don't** указывать конкретные даты и праздничные оговорки в анонсе оценки на главной.

@@ -1,159 +1,706 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T00:00:00Z",
-  "title": "Design System: Fitness City",
+  "generatedAt": "2026-12-13T00:00:00Z",
+  "title": "Design System: Fitness City — прототип v2",
   "extensions": {
     "colorMeta": {
-      "ink": { "role": "neutral", "displayName": "Ink Navy", "canonical": "#0E1A2E", "tonalRamp": ["#070D18", "#0E1A2E", "#22314A", "#3B4862", "#5F6B82", "#8D97AA", "#C3CAD6", "#EEF1F6"] },
-      "ink-2": { "role": "neutral", "displayName": "Slate Ink", "canonical": "#3B4862", "tonalRamp": ["#141B29", "#252F43", "#3B4862", "#55617A", "#727D94", "#9AA6BD", "#C9D0DC", "#F0F2F6"] },
-      "ground": { "role": "neutral", "displayName": "Clinical Ground", "canonical": "#F4F6FA", "tonalRamp": ["#262B33", "#4A515D", "#727A88", "#9DA5B2", "#C4CAD4", "#DCE2EC", "#EBEFF5", "#F4F6FA"] },
-      "paper": { "role": "neutral", "displayName": "Paper", "canonical": "#FFFFFF", "tonalRamp": ["#2A2A2A", "#555555", "#7F7F7F", "#A8A8A8", "#CFCFCF", "#E8E8E8", "#F5F5F5", "#FFFFFF"] },
-      "line": { "role": "neutral", "displayName": "Hairline", "canonical": "#DCE2EC", "tonalRamp": ["#2C323C", "#4D5563", "#717B8C", "#9AA6BD", "#BCC5D3", "#DCE2EC", "#EAEEF4", "#F6F8FB"] },
-      "blue": { "role": "primary", "displayName": "Licence Blue", "canonical": "#24489E", "tonalRamp": ["#0C1838", "#152C66", "#24489E", "#3D62B8", "#6B88CC", "#A0B4DE", "#D2DCF0", "#E8EEF9"] },
-      "blue-soft": { "role": "primary", "displayName": "Clinic Blue Wash", "canonical": "#E8EEF9", "tonalRamp": ["#0C1838", "#152C66", "#24489E", "#3D62B8", "#6B88CC", "#A0B4DE", "#D6DFF0", "#E8EEF9"] },
-      "red": { "role": "secondary", "displayName": "Action Red", "canonical": "#C42A30", "tonalRamp": ["#3D0B0D", "#6E1418", "#A62026", "#C42A30", "#D9575C", "#E88C8F", "#F4C3C4", "#FBE6E6"] },
-      "red-hover": { "role": "secondary", "displayName": "Pressed Red", "canonical": "#A62026", "tonalRamp": ["#3D0B0D", "#6E1418", "#A62026", "#C42A30", "#D9575C", "#E88C8F", "#F4C3C4", "#FBE6E6"] },
-      "overlay-navy": { "role": "neutral", "displayName": "Overlay Navy", "canonical": "#0A1222", "tonalRamp": ["#05090F", "#0A1222", "#1A2740", "#33415C", "#5A6780", "#8A95AA", "#C0C7D4", "#EDF0F5"] },
-      "field-start": { "role": "tertiary", "displayName": "Field Blue", "canonical": "#1C3D8F", "tonalRamp": ["#0A1636", "#13295F", "#1C3D8F", "#3657AA", "#6580C4", "#9CAFDB", "#CFD9EF", "#ECF0F9"] },
-      "field-mid": { "role": "tertiary", "displayName": "Field Violet", "canonical": "#46408A", "tonalRamp": ["#17152E", "#2C2858", "#46408A", "#5F59A3", "#8682BE", "#B0ADD7", "#D9D7EE", "#F0EFF8"] },
-      "field-end": { "role": "tertiary", "displayName": "Field Crimson", "canonical": "#A42A3E", "tonalRamp": ["#360D14", "#6A1A27", "#A42A3E", "#BE4A5C", "#D27A88", "#E3A9B2", "#F2D5DA", "#FAEEF0"] }
+      "act": {
+        "role": "primary",
+        "displayName": "Глиняная терракота",
+        "canonical": "#A94F30",
+        "tonalRamp": [
+          "#401E12",
+          "#5D2B1A",
+          "#7A3923",
+          "#95462A",
+          "#A94F30",
+          "#C58772",
+          "#DDB9AC",
+          "#F5EAE6"
+        ]
+      },
+      "act-hover": {
+        "role": "primary",
+        "displayName": "Терракота, наведение",
+        "canonical": "#91422A",
+        "tonalRamp": [
+          "#371910",
+          "#502417",
+          "#68301E",
+          "#803A25",
+          "#91422A",
+          "#B47E6E",
+          "#D3B3AA",
+          "#F2E8E5"
+        ]
+      },
+      "act-soft": {
+        "role": "primary",
+        "displayName": "Поле фитнеса",
+        "canonical": "#F1E4D9",
+        "tonalRamp": [
+          "#5C5752",
+          "#857D77",
+          "#AEA49C",
+          "#D4C9BF",
+          "#F1E4D9",
+          "#F5EDE5",
+          "#F9F4F0",
+          "#FDFCFA"
+        ]
+      },
+      "fit-deep": {
+        "role": "primary",
+        "displayName": "Глубокая терракота (текст)",
+        "canonical": "#8A3D23",
+        "tonalRamp": [
+          "#34170D",
+          "#4C2213",
+          "#632C19",
+          "#79361F",
+          "#8A3D23",
+          "#AF7B69",
+          "#D0B1A7",
+          "#F1E8E5"
+        ]
+      },
+      "fit-line": {
+        "role": "primary",
+        "displayName": "Линия фитнеса",
+        "canonical": "rgba(138, 61, 35, 0.2)"
+      },
+      "act-on-night": {
+        "role": "primary",
+        "displayName": "Терракота на ночи",
+        "canonical": "#E28A66",
+        "tonalRamp": [
+          "#3A1A10",
+          "#5C2918",
+          "#7E3820",
+          "#9A4326",
+          "#B04E2E",
+          "#C9785A",
+          "#E2AE96",
+          "#F6E6DD"
+        ]
+      },
+      "med": {
+        "role": "secondary",
+        "displayName": "Зелень Машука",
+        "canonical": "#2E6153",
+        "tonalRamp": [
+          "#112520",
+          "#19352E",
+          "#21463C",
+          "#285549",
+          "#2E6153",
+          "#71948A",
+          "#ABC0BA",
+          "#E6ECEA"
+        ]
+      },
+      "med-deep": {
+        "role": "secondary",
+        "displayName": "Глубокая зелень (поле оценки)",
+        "canonical": "#23483F",
+        "tonalRamp": [
+          "#0D1B18",
+          "#132823",
+          "#19342D",
+          "#1F3F37",
+          "#23483F",
+          "#69837C",
+          "#A7B6B2",
+          "#E5E9E8"
+        ]
+      },
+      "med-field": {
+        "role": "secondary",
+        "displayName": "Поле медицины",
+        "canonical": "#E3E8E0",
+        "tonalRamp": [
+          "#565855",
+          "#7D807B",
+          "#A3A7A1",
+          "#C8CCC5",
+          "#E3E8E0",
+          "#ECEFEA",
+          "#F4F6F3",
+          "#FCFCFB"
+        ]
+      },
+      "med-line": {
+        "role": "secondary",
+        "displayName": "Линия медицины",
+        "canonical": "#C7D4CA"
+      },
+      "med-accent": {
+        "role": "secondary",
+        "displayName": "Мятный акцент на тёмной зелени",
+        "canonical": "#BFDCCC"
+      },
+      "on-med": {
+        "role": "secondary",
+        "displayName": "Текст на тёмной зелени",
+        "canonical": "#F3EEE6"
+      },
+      "on-med-2": {
+        "role": "secondary",
+        "displayName": "Вторичный текст на тёмной зелени",
+        "canonical": "#CFDDD3"
+      },
+      "care": {
+        "role": "tertiary",
+        "displayName": "Вересковая слива",
+        "canonical": "#7A5674",
+        "tonalRamp": [
+          "#2E212C",
+          "#432F40",
+          "#583E54",
+          "#6B4C66",
+          "#7A5674",
+          "#A58CA0",
+          "#CABBC7",
+          "#EFEBEE"
+        ]
+      },
+      "care-deep": {
+        "role": "tertiary",
+        "displayName": "Глубокая слива (текст)",
+        "canonical": "#67465F",
+        "tonalRamp": [
+          "#271B24",
+          "#392634",
+          "#4A3244",
+          "#5B3E54",
+          "#67465F",
+          "#988192",
+          "#C2B5BF",
+          "#EDE9EC"
+        ]
+      },
+      "care-field": {
+        "role": "tertiary",
+        "displayName": "Поле ухода",
+        "canonical": "#EFE4E4",
+        "tonalRamp": [
+          "#5B5757",
+          "#837D7D",
+          "#ACA4A4",
+          "#D2C9C9",
+          "#EFE4E4",
+          "#F4EDED",
+          "#F9F4F4",
+          "#FDFCFC"
+        ]
+      },
+      "care-line": {
+        "role": "tertiary",
+        "displayName": "Линия ухода",
+        "canonical": "#DECCD0"
+      },
+      "kids": {
+        "role": "tertiary",
+        "displayName": "Охра (дети)",
+        "canonical": "#B9822E",
+        "tonalRamp": [
+          "#3A2810",
+          "#5A3E17",
+          "#7E5820",
+          "#9C6D27",
+          "#B9822E",
+          "#D2A35D",
+          "#E8CC9E",
+          "#F8F0E2"
+        ]
+      },
+      "kids-field": {
+        "role": "tertiary",
+        "displayName": "Поле детского слота",
+        "canonical": "#F4EAD8",
+        "tonalRamp": [
+          "#5D5952",
+          "#868177",
+          "#B0A89C",
+          "#D7CEBE",
+          "#F4EAD8",
+          "#F8F1E4",
+          "#FBF7EF",
+          "#FEFCFA"
+        ]
+      },
+      "gold": {
+        "role": "tertiary",
+        "displayName": "Звезда рейтинга",
+        "canonical": "#C38B1E"
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Тёплая слоновая кость",
+        "canonical": "#F3EEE6",
+        "tonalRamp": [
+          "#5C5A57",
+          "#86837E",
+          "#AFABA6",
+          "#D6D1CA",
+          "#F3EEE6",
+          "#F7F3EE",
+          "#FAF8F5",
+          "#FEFDFC"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Тёплая белая панель",
+        "canonical": "#FCFAF6"
+      },
+      "sand": {
+        "role": "neutral",
+        "displayName": "Песок",
+        "canonical": "#E7DED0",
+        "tonalRamp": [
+          "#58544F",
+          "#7F7A72",
+          "#A6A096",
+          "#CBC3B7",
+          "#E7DED0",
+          "#EFE9DF",
+          "#F5F2EC",
+          "#FCFBF9"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Линия",
+        "canonical": "#DED5C8"
+      },
+      "line-soft": {
+        "role": "neutral",
+        "displayName": "Мягкая линия",
+        "canonical": "#E9E2D7"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Графитовые чернила",
+        "canonical": "#1B2631",
+        "tonalRamp": [
+          "#0A0E13",
+          "#0F151B",
+          "#131B23",
+          "#18212B",
+          "#1B2631",
+          "#646B73",
+          "#A4A8AD",
+          "#E4E5E6"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Вторичный графит",
+        "canonical": "#4A5461",
+        "tonalRamp": [
+          "#1C2025",
+          "#292E35",
+          "#353C46",
+          "#414A55",
+          "#4A5461",
+          "#848B94",
+          "#B7BBC0",
+          "#E9EAEC"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Третичный графит и пунктир маршрута",
+        "canonical": "#5E6773",
+        "tonalRamp": [
+          "#24272C",
+          "#34393F",
+          "#444A53",
+          "#535B65",
+          "#5E6773",
+          "#9298A0",
+          "#BFC2C7",
+          "#ECEDEE"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Графитовая ночь",
+        "canonical": "#1A242E",
+        "tonalRamp": [
+          "#0A0E11",
+          "#0E1419",
+          "#131A21",
+          "#172028",
+          "#1A242E",
+          "#636A71",
+          "#A3A7AB",
+          "#E4E5E6"
+        ]
+      },
+      "on-night": {
+        "role": "neutral",
+        "displayName": "Текст на ночи",
+        "canonical": "#F3EEE6"
+      },
+      "on-night-2": {
+        "role": "neutral",
+        "displayName": "Вторичный текст на ночи",
+        "canonical": "#AEB6BF"
+      },
+      "night-line": {
+        "role": "neutral",
+        "displayName": "Линия на ночи",
+        "canonical": "rgba(243, 238, 230, 0.14)"
+      },
+      "todo-bg": {
+        "role": "neutral",
+        "displayName": "Метка «уточняется», фон",
+        "canonical": "#FBF1D9",
+        "tonalRamp": [
+          "#3A2A0B",
+          "#6B4A12",
+          "#8F6A22",
+          "#B8903A",
+          "#D9B865",
+          "#EDD79A",
+          "#F7E8C2",
+          "#FBF1D9"
+        ]
+      },
+      "todo-ink": {
+        "role": "neutral",
+        "displayName": "Метка «уточняется», текст",
+        "canonical": "#6B4A12",
+        "tonalRamp": [
+          "#3A2A0B",
+          "#6B4A12",
+          "#8F6A22",
+          "#B8903A",
+          "#D9B865",
+          "#EDD79A",
+          "#F7E8C2",
+          "#FBF1D9"
+        ]
+      }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "Hero brand line only." },
-      "display-sub": { "displayName": "Display Sub", "purpose": "Light line under the hero brand line." },
-      "headline": { "displayName": "Headline", "purpose": "Section h2, balanced wrap." },
-      "title": { "displayName": "Title", "purpose": "Fact terms, tile titles, state panel headings." },
-      "title-sm": { "displayName": "Title Small", "purpose": "FAQ questions, trainer names, route numbers." },
-      "body": { "displayName": "Body", "purpose": "Running text; 1rem under 760px; measures capped at 62ch." },
-      "label": { "displayName": "Label", "purpose": "Buttons, nav, form labels, link rows. Sentence case." }
+      "display": {
+        "displayName": "Display",
+        "purpose": "H1 главной; на ≤760px 2.05rem в три строки."
+      },
+      "display-page": {
+        "displayName": "Display страниц",
+        "purpose": "H1 внутренних страниц."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Заголовки секций."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Заголовки карточек, принципов, станций, услуг."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Цены, время, дни суббот, рейтинг; всегда табличные цифры."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Подзаголовок героя и страниц, ≤60ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Основной текст, абзацы 46–70ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Метки, статусы, подписи заглушек."
+      }
     },
-    "gradients": [
-      { "name": "field", "value": "linear-gradient(118deg, #1C3D8F 0%, #46408A 48%, #A42A3E 100%)", "purpose": "Whole-section background for the approach band and the booking band only." },
-      { "name": "hero-overlay", "value": "radial-gradient(120% 80% at 50% 45%, rgba(10,18,34,0.45) 0%, rgba(10,18,34,0.82) 70%), linear-gradient(180deg, rgba(10,18,34,0.55) 0%, rgba(10,18,34,0.35) 40%, rgba(10,18,34,0.9) 100%)", "purpose": "Ink-navy overlay over the hall photo." }
-    ],
     "shadows": [
-      { "name": "plate-lift", "value": "0 10px 30px -14px rgba(10,18,34,0.45)", "purpose": "Floating header plate; gains a 1px Hairline ring on scroll." },
-      { "name": "button-lift", "value": "0 10px 22px -12px rgba(6,12,30,0.55)", "purpose": "Primary red buttons." },
-      { "name": "panel-on-field", "value": "0 30px 60px -30px rgba(6,12,30,0.6)", "purpose": "White panels sitting on a gradient field." },
-      { "name": "hover-lift", "value": "0 18px 40px -18px rgba(14,26,46,0.28)", "purpose": "Direction tiles on hover with a 4px rise." }
+      {
+        "name": "shadow-rest",
+        "value": "0 1px 2px rgba(27, 38, 49, 0.04), 0 14px 32px -22px rgba(27, 38, 49, 0.24)",
+        "purpose": "Тень покоя: карточки развилки, тарифы, новости, карточки специалистов, плакаты, карточка лицензии. Мягкая, со смещением вниз — даёт глубину без «коробок»."
+      },
+      {
+        "name": "shadow-lift",
+        "value": "0 18px 38px -24px rgba(24, 34, 46, 0.34)",
+        "purpose": "Наведение на карточки развилки (вместе со сдвигом −2…−3px); светлая карточка результата."
+      },
+      {
+        "name": "shadow-float",
+        "value": "0 28px 56px -26px rgba(24, 34, 46, 0.45), 0 3px 8px -3px rgba(24, 34, 46, 0.14)",
+        "purpose": "Демо-чат, тост."
+      },
+      {
+        "name": "header-scrolled",
+        "value": "0 10px 24px -22px rgba(24, 34, 46, 0.4)",
+        "purpose": "Шапка после прокрутки, вместе с линией line."
+      }
     ],
     "motion": [
-      { "name": "ease", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "The single easing for every transition." },
-      { "name": "hover", "value": "0.3s-0.5s", "purpose": "Hover colour, border and lift transitions." },
-      { "name": "route-draw", "value": "transform 1.8s, step fills staggered 0.35s", "purpose": "The one authored motion: diagnostics route line draws once on scroll into view; final step fills red. Rendered pre-drawn under reduced motion." },
-      { "name": "reduced-motion", "value": "durations 0.01ms, delays 0s, smooth scroll off", "purpose": "Global prefers-reduced-motion collapse." }
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Тихое наведение, смена страницы, раскрытия, оседание фото первого экрана."
+      },
+      {
+        "name": "hero-settle",
+        "value": "transform: scale(1.04) → none, 1.6s ease",
+        "purpose": "Единственное авторское движение: фото первого экрана мягко «оседает». Всё видно с первого кадра."
+      },
+      {
+        "name": "page-in",
+        "value": "0.5s ease, translateY(10px)",
+        "purpose": "Смена страницы по хеш-маршруту."
+      },
+      {
+        "name": "sheet-in",
+        "value": "0.42s ease, translateY(16px) scale(0.97)",
+        "purpose": "Открытие демо-чата (только прототип)."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Все длительности ≈0, фото стоит на месте."
+      }
     ],
     "breakpoints": [
-      { "name": "mobile", "value": "760px" },
-      { "name": "tablet", "value": "1080px" }
+      {
+        "name": "xl",
+        "value": "1399px"
+      },
+      {
+        "name": "lg-plans",
+        "value": "1279px"
+      },
+      {
+        "name": "lg-nav",
+        "value": "1199px"
+      },
+      {
+        "name": "md-wide",
+        "value": "1099px"
+      },
+      {
+        "name": "md",
+        "value": "900px"
+      },
+      {
+        "name": "sm-bar",
+        "value": "760px"
+      },
+      {
+        "name": "sm",
+        "value": "640px"
+      }
     ]
   },
   "components": [
     {
-      "name": "Primary Button",
+      "name": "Кнопка действия",
       "kind": "button",
-      "refersTo": "button-primary",
-      "description": "Red pill for booking, calling or writing. The only red control.",
-      "html": "<a class=\"ds-btn-primary\" href=\"#\">Записаться на диагностику</a>",
-      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; font: 600 1rem/1.2 'Onest', system-ui, sans-serif; color: #fff; background: #C42A30; border: 1.5px solid transparent; border-radius: 999px; text-decoration: none; box-shadow: 0 10px 22px -12px rgba(6,12,30,0.55); transition: background-color 0.35s cubic-bezier(0.16,1,0.3,1), box-shadow 0.35s cubic-bezier(0.16,1,0.3,1), transform 0.35s cubic-bezier(0.16,1,0.3,1); } .ds-btn-primary:hover { background: #A62026; box-shadow: 0 14px 28px -12px rgba(6,12,30,0.6); } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 3px solid #24489E; outline-offset: 3px; }"
+      "refersTo": "button-act",
+      "description": "Единственная терракотовая заливка; одна главная кнопка на смысловой блок. Без тени.",
+      "html": "<button class=\"ds-btn-act\">Выбрать субботу<svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></button>",
+      "css": ".ds-btn-act { display: inline-flex; align-items: center; gap: 0.55em; min-height: 50px; padding: 0 1.35rem; border: 1px solid transparent; border-radius: 999px; background: var(--act, #B04E2E); color: #fff; font: 600 1rem/1.1 var(--font-text, Onest, system-ui, sans-serif); letter-spacing: -0.005em; cursor: pointer; transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-act:hover { background: var(--act-hover, #9A4326); } .ds-btn-act:active { transform: translateY(1px); } .ds-btn-act:focus-visible { outline: 2px solid var(--ink, #18222E); outline-offset: 3px; }"
     },
     {
-      "name": "Outline Button",
+      "name": "Карточка развилки",
+      "kind": "custom",
+      "refersTo": "fork-card",
+      "description": "Развилка «С чем вы пришли?»: текст прижат к низу — заголовок в два-три слова, одна строка-акцент, метка контура и круглая стрелка; вся карточка — одна ссылка. «В своём темпе» — фото просторного зала на всю карточку с тёплым затемнением снизу; медицина, дети и уход — цветное поле контура с фактурой и крупным тонким знаком (амплитуда сустава, отскок мяча, круги на воде). Сетка 7/5, затем 5/7.",
+      "html": "<a class=\"ds-fork\" href=\"#\"><svg class=\"ds-fork__mark\" viewBox=\"0 0 400 400\" aria-hidden=\"true\"><path d=\"M248 48A104 104 0 0 0 352 152\"/><path d=\"M156 48A196 196 0 0 0 352 244\" stroke-opacity=\".8\"/><path d=\"M64 48A288 288 0 0 0 352 336\" stroke-opacity=\".6\"/><path d=\"M352 48L148.8 308\" stroke-opacity=\".9\"/><circle cx=\"352\" cy=\"48\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"231.3\" cy=\"202.5\" r=\"6\" fill=\"currentColor\" stroke=\"none\"/></svg><div class=\"ds-fork__body\"><h3 class=\"ds-fork__title\">Спина и суставы</h3><p class=\"ds-fork__accent\">ЛФК, медицинский массаж, физиотерапия — по лицензии</p><span class=\"ds-fork__foot\"><span class=\"ds-fork__tag\"><i></i>Медицина</span><span class=\"ds-fork__go\">→</span></span></div></a>",
+      "css": ".ds-fork { position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: flex-end; max-width: 460px; min-height: 420px; overflow: hidden; border-radius: 28px; color: var(--on-med, #F3EEE6); text-decoration: none; font-family: var(--font-text, Onest, system-ui, sans-serif); background: radial-gradient(90% 70% at 86% 8%, rgba(191, 220, 204, 0.16), rgba(191, 220, 204, 0) 70%), var(--med-deep, #23483F); box-shadow: 0 1px 2px rgba(27, 38, 49, 0.04), 0 14px 32px -22px rgba(27, 38, 49, 0.24); transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1); } .ds-fork:hover { transform: translateY(-3px); box-shadow: 0 18px 38px -24px rgba(24, 34, 46, 0.34); } .ds-fork:focus-visible { outline: 2px solid var(--ink, #1B2631); outline-offset: 4px; } .ds-fork__mark { position: absolute; z-index: -1; top: -8%; right: -12%; width: 100%; overflow: visible; fill: none; stroke: #BFDCCC; stroke-width: 1.3; opacity: 0.5; } .ds-fork__body { display: flex; flex-direction: column; gap: 0.45rem; padding: 30px; } .ds-fork__title { margin: 0; font: 400 2.5rem/1.02 var(--font-display, Geologica, sans-serif); letter-spacing: -0.032em; } .ds-fork__accent { margin: 0; max-width: 36ch; color: var(--on-med-2, #CFDDD3); font-size: 1.02rem; line-height: 1.45; } .ds-fork__foot { display: flex; align-items: center; justify-content: space-between; margin-top: 0.9rem; } .ds-fork__tag { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 30px; padding: 0 0.75rem 0 0.62rem; border-radius: 999px; background: rgba(243, 238, 230, 0.14); font-weight: 600; font-size: 0.875rem; } .ds-fork__tag i { width: 7px; height: 7px; border-radius: 50%; background: #BFDCCC; } .ds-fork__go { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--paper, #FCFAF6); color: var(--ink, #1B2631); transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-fork:hover .ds-fork__go { transform: translateX(4px); }"
+    },
+    {
+      "name": "Контурная кнопка",
       "kind": "button",
-      "refersTo": "button-outline",
-      "description": "Secondary pill on light ground; turns blue on hover.",
-      "html": "<a class=\"ds-btn-outline\" href=\"#\">Яндекс Карты</a>",
-      "css": ".ds-btn-outline { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; font: 600 1rem/1.2 'Onest', system-ui, sans-serif; color: #0E1A2E; background: #fff; border: 1.5px solid #DCE2EC; border-radius: 999px; text-decoration: none; transition: border-color 0.35s cubic-bezier(0.16,1,0.3,1), color 0.35s cubic-bezier(0.16,1,0.3,1); } .ds-btn-outline:hover { border-color: #24489E; color: #24489E; } .ds-btn-outline:focus-visible { outline: 3px solid #24489E; outline-offset: 3px; }"
+      "refersTo": "button-ghost",
+      "description": "Вторичные действия рядом с главной: позвонить, WhatsApp.",
+      "html": "<button class=\"ds-btn-ghost\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2\"/></svg>Позвонить</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; gap: 0.55em; min-height: 50px; padding: 0 1.35rem; border: 1px solid rgba(24, 34, 46, 0.24); border-radius: 999px; background: transparent; color: var(--ink, #18222E); font: 600 1rem/1.1 var(--font-text, Onest, system-ui, sans-serif); cursor: pointer; transition: border-color 0.25s, background-color 0.25s; } .ds-btn-ghost:hover { border-color: var(--ink, #18222E); background: rgba(24, 34, 46, 0.04); } .ds-btn-ghost:focus-visible { outline: 2px solid var(--ink, #18222E); outline-offset: 3px; }"
     },
     {
-      "name": "Header Plate",
-      "kind": "nav",
-      "refersTo": "header-plate",
-      "description": "White floating pill holding the logo, pill links and the red phone.",
-      "html": "<div class=\"ds-plate\"><span class=\"ds-logo\">Fitness City</span><nav class=\"ds-nav\"><a href=\"#\">Направления</a><a href=\"#\">Диагностика</a><a href=\"#\">Команда</a><a href=\"#\">Контакты</a></nav><a class=\"ds-phone\" href=\"#\">+7 938 313-77-17</a></div>",
-      "css": ".ds-plate { display: flex; align-items: center; gap: 28px; padding: 10px 12px 10px 22px; background: rgba(255,255,255,0.96); border-radius: 999px; box-shadow: 0 10px 30px -14px rgba(10,18,34,0.45); font-family: 'Onest', system-ui, sans-serif; } .ds-logo { font: 600 1rem 'Geologica', system-ui, sans-serif; color: #0E1A2E; } .ds-nav { display: flex; gap: 6px; margin-inline: auto; } .ds-nav a { padding: 10px 14px; border-radius: 999px; font-size: 0.9375rem; font-weight: 500; color: #0E1A2E; text-decoration: none; transition: background-color 0.3s cubic-bezier(0.16,1,0.3,1), color 0.3s cubic-bezier(0.16,1,0.3,1); } .ds-nav a:hover { background: #E8EEF9; color: #24489E; } .ds-nav a:focus-visible { outline: 3px solid #24489E; outline-offset: 3px; } .ds-phone { display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; font-weight: 600; font-size: 0.9375rem; color: #fff; background: #C42A30; border-radius: 999px; text-decoration: none; } .ds-phone:hover { background: #A62026; }"
-    },
-    {
-      "name": "Tag",
+      "name": "Чип фильтра",
       "kind": "chip",
-      "refersTo": "chip-tag",
-      "description": "Blue wash pill for specialisations and attributes.",
-      "html": "<span class=\"ds-tag\">ЛФК</span>",
-      "css": ".ds-tag { display: inline-block; padding: 3px 10px; font: 400 0.8125rem/1.5 'Onest', system-ui, sans-serif; color: #24489E; background: #E8EEF9; border-radius: 999px; }"
+      "refersTo": "chip",
+      "description": "Фильтры, вкладки дней; выбранное состояние — графит, не терракота.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"true\">Все <span class=\"ds-chip__count\">24</span></button><button class=\"ds-chip\" aria-pressed=\"false\">Медицина <span class=\"ds-chip__count\">6</span></button></div>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; } .ds-chip { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 44px; padding: 0 1rem; border: 1px solid var(--line, #DAD7CE); border-radius: 999px; background: var(--paper, #fff); color: var(--ink-2, #475463); font: 600 0.95rem var(--font-text, Onest, system-ui, sans-serif); cursor: pointer; transition: background-color 0.25s, color 0.25s, border-color 0.25s; } .ds-chip:hover { border-color: var(--ink-3, #5E6875); color: var(--ink, #18222E); } .ds-chip[aria-pressed=\"true\"] { background: var(--ink, #18222E); border-color: var(--ink, #18222E); color: var(--on-night, #F4F3EF); } .ds-chip:focus-visible { outline: 2px solid var(--ink, #18222E); outline-offset: 3px; } .ds-chip__count { font-weight: 500; opacity: 0.72; font-variant-numeric: tabular-nums; }"
     },
     {
-      "name": "State Selector on Field",
+      "name": "Контурные метки",
       "kind": "chip",
-      "refersTo": "card-panel",
-      "description": "Signature interaction: pill toggles on the gradient field driving a white panel.",
-      "html": "<div class=\"ds-field\"><div class=\"ds-states\"><button class=\"ds-state\" aria-selected=\"true\">Напряжение и усталость</button><button class=\"ds-state\" aria-selected=\"false\">Нет сил и энергии</button></div><div class=\"ds-panel\"><h3>Мягкая нагрузка</h3><p>Тренер смотрит на дыхание и пульс, затем выбирает нагрузку.</p></div></div>",
-      "css": ".ds-field { display: grid; gap: 24px; padding: 32px; color: #fff; background: linear-gradient(118deg, #1C3D8F 0%, #46408A 48%, #A42A3E 100%); font-family: 'Onest', system-ui, sans-serif; } .ds-states { display: flex; flex-wrap: wrap; gap: 10px; } .ds-state { min-height: 48px; padding: 0 20px; font: 500 0.9688rem/1.2 'Onest', system-ui, sans-serif; color: #fff; background: rgba(255,255,255,0.08); border: 1.5px solid rgba(255,255,255,0.35); border-radius: 999px; cursor: pointer; transition: background-color 0.35s cubic-bezier(0.16,1,0.3,1), border-color 0.35s cubic-bezier(0.16,1,0.3,1); } .ds-state:hover { border-color: #fff; background: rgba(255,255,255,0.16); } .ds-state[aria-selected=\"true\"] { background: #fff; color: #0E1A2E; border-color: #fff; } .ds-state:focus-visible { outline: 3px solid #fff; outline-offset: 3px; } .ds-panel { display: grid; gap: 14px; padding: 32px; color: #0E1A2E; background: #fff; border-radius: 18px; box-shadow: 0 30px 60px -30px rgba(6,12,30,0.6); } .ds-panel h3 { margin: 0; font: 600 1.5rem/1.2 'Geologica', system-ui, sans-serif; letter-spacing: -0.02em; } .ds-panel p { margin: 0; color: #3B4862; }"
+      "refersTo": "tag-med",
+      "description": "Метка контура: тонированный фон, точка, текст глубокого оттенка.",
+      "html": "<div class=\"ds-tags\"><span class=\"ds-tag ds-tag--med\"><i></i>Медицинская услуга</span><span class=\"ds-tag ds-tag--fit\"><i></i>Фитнес</span><span class=\"ds-tag ds-tag--care\"><i></i>Не медицинская услуга</span></div>",
+      "css": ".ds-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; } .ds-tag { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 30px; padding: 0 0.75rem 0 0.62rem; border-radius: 999px; font: 600 0.875rem/1 var(--font-text, Onest, system-ui, sans-serif); white-space: nowrap; } .ds-tag i { width: 7px; height: 7px; border-radius: 50%; } .ds-tag--med { background: rgba(46, 106, 92, 0.12); color: var(--med-deep, #245548); } .ds-tag--med i { background: var(--med, #2E6A5C); } .ds-tag--fit { background: rgba(176, 78, 46, 0.12); color: var(--fit-deep, #8E3D22); } .ds-tag--fit i { background: var(--act, #B04E2E); } .ds-tag--care { background: rgba(122, 88, 118, 0.13); color: var(--care-deep, #6B4C68); } .ds-tag--care i { background: var(--care, #7A5876); }"
     },
     {
-      "name": "Input on Field",
-      "kind": "input",
-      "refersTo": "input-on-field",
-      "description": "White 56px field on the booking gradient; focus turns the border ink.",
-      "html": "<div class=\"ds-field-bg\"><label class=\"ds-label\" for=\"ds-name\">Имя</label><input class=\"ds-input\" id=\"ds-name\" placeholder=\"Как к вам обращаться\"></div>",
-      "css": ".ds-field-bg { display: grid; gap: 8px; padding: 24px; background: linear-gradient(118deg, #1C3D8F 0%, #46408A 48%, #A42A3E 100%); } .ds-label { font: 600 0.9375rem 'Onest', system-ui, sans-serif; color: #fff; } .ds-input { min-height: 56px; padding: 0 18px; font: 400 1.0625rem/1.2 'Onest', system-ui, sans-serif; color: #0E1A2E; background: #fff; border: 2px solid transparent; border-radius: 12px; transition: border-color 0.3s cubic-bezier(0.16,1,0.3,1), box-shadow 0.3s cubic-bezier(0.16,1,0.3,1); } .ds-input::placeholder { color: #69758C; } .ds-input:focus { outline: none; border-color: #0E1A2E; box-shadow: 0 0 0 4px rgba(255,255,255,0.4); }"
-    },
-    {
-      "name": "Ruled List",
+      "name": "Строка лицензии (первый экран)",
       "kind": "custom",
-      "refersTo": "",
-      "description": "Facts separated by 1px hairline rules, no boxes.",
-      "html": "<dl class=\"ds-facts\"><div class=\"ds-fact\"><dt>13 лет</dt><dd>Семейный фитнес-центр, построенный вокруг здоровья клиента.</dd></div><div class=\"ds-fact\"><dt>Медицинская лицензия</dt><dd>Номер и документы в открытом доступе.</dd></div></dl>",
-      "css": ".ds-facts { margin: 0; display: grid; font-family: 'Onest', system-ui, sans-serif; } .ds-fact { display: grid; gap: 8px; padding: 28px 0; border-top: 1px solid #DCE2EC; } .ds-fact:last-child { border-bottom: 1px solid #DCE2EC; } .ds-fact dt { font: 600 1.5rem/1.2 'Geologica', system-ui, sans-serif; letter-spacing: -0.02em; color: #0E1A2E; } .ds-fact dd { margin: 0; color: #3B4862; }"
+      "refersTo": "hero__license",
+      "description": "Спокойная строка-ссылка под шагами первого экрана: точка med, «Медицинская лицензия», номер. Не лежит поверх картинок.",
+      "html": "<a class=\"ds-hlic\" href=\"#\"><i></i>Медицинская лицензия <span>ЛО41-01197-26/07349529</span> <b>→</b></a>",
+      "css": ".ds-hlic { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0.2rem 0.5rem; color: var(--med-deep, #23483F); font: 600 0.9rem var(--font-text, Onest, system-ui, sans-serif); text-decoration: none; } .ds-hlic i { width: 7px; height: 7px; border-radius: 50%; background: var(--med, #2E6153); } .ds-hlic span { color: var(--ink-2, #4A5461); font-weight: 500; font-variant-numeric: tabular-nums; } .ds-hlic:hover { text-decoration: underline; text-underline-offset: 0.25em; } .ds-hlic:focus-visible { outline: 2px solid var(--ink, #1B2631); outline-offset: 3px; }"
     },
     {
-      "name": "Diagnostics Route",
+      "name": "Карточка лицензии",
+      "kind": "card",
+      "refersTo": "license-card",
+      "description": "Тёмно-зелёный «документ» в секции медицины на главной: внутренняя рамка 1px, метка, номер лицензии в одну строку табличными цифрами, дата и перечень услуг, внизу ссылка на сведения о медорганизации.",
+      "html": "<a class=\"ds-lic\" href=\"#\"><span class=\"ds-lic__label\"><i></i>Медицинская лицензия</span><span class=\"ds-lic__num\">ЛО41-01197-26/07349529</span><span class=\"ds-lic__meta\">от 09.10.2026 · лечебная физкультура, медицинский массаж, физиотерапия</span><span class=\"ds-lic__link\">Сведения о медорганизации <b>→</b></span></a>",
+      "css": ".ds-lic { position: relative; isolation: isolate; display: flex; flex-direction: column; gap: 0.55rem; max-width: 440px; padding: 34px; border-radius: 28px; color: var(--on-med, #F3EEE6); text-decoration: none; font-family: var(--font-text, Onest, system-ui, sans-serif); background: radial-gradient(90% 80% at 100% 0%, rgba(191, 220, 204, 0.16), rgba(191, 220, 204, 0) 70%), var(--med-deep, #23483F); box-shadow: 0 1px 2px rgba(27, 38, 49, 0.04), 0 14px 32px -22px rgba(27, 38, 49, 0.24); transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); } .ds-lic::before { content: \"\"; position: absolute; inset: 10px; z-index: -1; border: 1px solid rgba(243, 238, 230, 0.16); border-radius: 20px; } .ds-lic:hover { transform: translateY(-3px); } .ds-lic:focus-visible { outline: 2px solid var(--ink, #1B2631); outline-offset: 4px; } .ds-lic__label { display: flex; align-items: center; gap: 0.55rem; color: var(--on-med-2, #CFDDD3); font-size: 0.9rem; font-weight: 600; } .ds-lic__label i { width: 8px; height: 8px; border-radius: 50%; background: #BFDCCC; } .ds-lic__num { margin-top: 0.35rem; font: 360 1.9rem/1.1 var(--font-display, Geologica, sans-serif); letter-spacing: -0.015em; font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-lic__meta { color: var(--on-med-2, #CFDDD3); font-size: 0.98rem; line-height: 1.5; } .ds-lic__link { display: flex; justify-content: space-between; margin-top: 1rem; padding-top: 1.1rem; border-top: 1px solid rgba(243, 238, 230, 0.18); font-weight: 600; }"
+    },
+    {
+      "name": "Первый визит (шаги)",
       "kind": "custom",
-      "refersTo": "",
-      "description": "Four-step route; the blue line draws once, the last step fills red.",
-      "html": "<ol class=\"ds-route\"><li><span class=\"ds-num\">1</span>Беседа</li><li><span class=\"ds-num\">2</span>Осанка</li><li><span class=\"ds-num\">3</span>Подвижность</li><li><span class=\"ds-num ds-last\">4</span>Программа</li></ol>",
-      "css": ".ds-route { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin: 0; padding: 0; list-style: none; font-family: 'Onest', system-ui, sans-serif; color: #3B4862; } .ds-route::before { content: ''; position: absolute; left: 24px; right: 24px; top: 24px; height: 2px; background: #24489E; } .ds-route li { position: relative; display: grid; gap: 12px; } .ds-num { position: relative; z-index: 1; display: grid; place-items: center; width: 50px; height: 50px; font: 600 1.125rem/1 'Geologica', system-ui, sans-serif; color: #fff; background: #24489E; border: 2px solid #24489E; border-radius: 50%; } .ds-last { background: #C42A30; border-color: #C42A30; }"
+      "refersTo": "path",
+      "description": "Сигнатурный список первого экрана: три шага типографикой — строчная цифра, тонкие линии, оценка на глиняной карточке с главной кнопкой, шаг 3 «Выберите раздел» — стрелка вниз к развилке (разделы в шагах не дублируются). Без кружков, пунктира и мелких оговорок.",
+      "html": "<ol class=\"ds-path\"><li class=\"ds-path__st\"><div class=\"ds-path__tx\"><span class=\"ds-path__n\">1</span><p class=\"ds-path__t\">Позвоните или напишите</p></div><button class=\"ds-path__ghost\" type=\"button\">Позвонить</button></li><li class=\"ds-path__st ds-path__st--main\"><div class=\"ds-path__tx\"><span class=\"ds-path__n\">2</span><p class=\"ds-path__t\">Бесплатная оценка тела</p><p class=\"ds-path__x\">По субботам в 12:00</p></div><button class=\"ds-path__btn\" type=\"button\">Выбрать субботу →</button></li><li class=\"ds-path__st\"><div class=\"ds-path__tx\"><span class=\"ds-path__n\">3</span><p class=\"ds-path__t\">Выберите раздел</p></div><button class=\"ds-path__ghost\" type=\"button\" aria-label=\"Выберите раздел\">↓</button></li></ol>",
+      "css": ".ds-path { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line, #DED5C8); font-family: var(--font-text, Onest, system-ui, sans-serif); color: var(--ink, #1B2631); } .ds-path__st { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0.75rem 1.5rem; padding: 0.95rem 0; border-bottom: 1px solid var(--line, #DED5C8); } .ds-path__st--main { margin: 0.5rem 0; padding: 1rem 1.1rem; border: 1px solid rgba(169, 79, 48, 0.2); border-radius: 20px; background: var(--act-soft, #F1E4D9); } .ds-path__tx { position: relative; padding-left: 1.9rem; } .ds-path__n { position: absolute; left: 0; top: 0.3rem; font: 500 0.88rem/1 var(--font-text, Onest, sans-serif); color: var(--ink-3, #5E6773); font-variant-numeric: tabular-nums; } .ds-path__st--main .ds-path__n { color: var(--fit-deep, #8A3D23); } .ds-path__t { margin: 0; font: 460 1.14rem/1.3 var(--font-display, Geologica, sans-serif); letter-spacing: -0.012em; } .ds-path__x { margin: 0.2rem 0 0; font-size: 0.94rem; line-height: 1.5; color: var(--ink-2, #4A5461); } .ds-path__x b { font-weight: 600; color: var(--ink, #1B2631); } .ds-path__btn { min-height: 42px; padding: 0 1.05rem; border: 0; border-radius: 999px; background: var(--act, #A94F30); color: #fff; font: 600 0.95rem var(--font-text, Onest, sans-serif); cursor: pointer; transition: background-color 0.25s; } .ds-path__btn:hover { background: var(--act-hover, #91422A); } .ds-path__ghost { min-height: 42px; padding: 0 1.05rem; border: 1px solid rgba(27, 38, 49, 0.24); border-radius: 999px; background: transparent; color: inherit; font: 600 0.95rem var(--font-text, Onest, sans-serif); cursor: pointer; } .ds-path__btn:focus-visible, .ds-path__ghost:focus-visible { outline: 2px solid var(--ink, #1B2631); outline-offset: 3px; }"
     },
     {
-      "name": "Mobile Action Bar",
+      "name": "Выбор субботы",
+      "kind": "custom",
+      "refersTo": "sat-chip-selected",
+      "description": "Сигнатурное взаимодействие на тёмной зелени: выбор дня переписывает сообщение WhatsApp. На главной — без конкретных дат (только «для себя / для ребёнка» и кнопки записи), даты — на странице оценки.",
+      "html": "<div class=\"ds-sat\"><p class=\"ds-sat__label\">Выберите субботу</p><div class=\"ds-sat__chips\"><button class=\"ds-sat__chip\" role=\"radio\" aria-checked=\"true\"><b>19</b><span>дек</span></button><button class=\"ds-sat__chip\" role=\"radio\" aria-checked=\"false\"><b>26</b><span>дек</span></button><button class=\"ds-sat__chip\" role=\"radio\" aria-checked=\"false\"><b>9</b><span>янв</span></button></div><p class=\"ds-sat__msg\">Сообщение: <q>Здравствуйте! Хочу на стартовую оценку в субботу, 19 декабря.</q></p></div>",
+      "css": ".ds-sat { display: grid; gap: 1rem; padding: 28px; border-radius: 20px; background: var(--med-deep, #245548); color: var(--on-med, #F4F3EF); font-family: var(--font-text, Onest, system-ui, sans-serif); } .ds-sat__label { margin: 0; font-size: 0.92rem; font-weight: 600; color: var(--on-med-2, #CFE0D8); } .ds-sat__chips { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.5rem; max-width: 470px; } .ds-sat__chip { display: grid; justify-items: center; gap: 0.15rem; padding: 0.6rem 0.3rem 0.55rem; border-radius: 14px; border: 1px solid rgba(244, 243, 239, 0.3); background: transparent; color: var(--on-med, #F4F3EF); cursor: pointer; transition: background-color 0.25s, border-color 0.25s, color 0.25s, transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-sat__chip b { font: 380 1.6rem/1 var(--font-display, Geologica, sans-serif); font-variant-numeric: tabular-nums; } .ds-sat__chip span { font-size: 0.85rem; opacity: 0.9; } .ds-sat__chip:hover:not(:disabled) { border-color: var(--on-med, #F4F3EF); transform: translateY(-1px); } .ds-sat__chip:focus-visible { outline: 2px solid var(--on-med, #F4F3EF); outline-offset: 3px; } .ds-sat__chip[aria-checked=\"true\"] { background: var(--on-med, #F4F3EF); border-color: var(--on-med, #F4F3EF); color: var(--med-deep, #245548); } .ds-sat__chip:disabled { cursor: not-allowed; border-style: dashed; color: var(--on-med-2, #CFE0D8); opacity: 0.75; } .ds-sat__msg { margin: 0; font-size: 0.9rem; color: var(--on-med-2, #CFE0D8); } .ds-sat__msg q { color: var(--on-med, #F4F3EF); }"
+    },
+    {
+      "name": "Навигация шапки",
       "kind": "nav",
-      "refersTo": "action-bar-main",
-      "description": "Fixed bottom strip on phones: call, WhatsApp, booking in red.",
-      "html": "<nav class=\"ds-bar\"><a href=\"#\">Позвонить</a><a href=\"#\">WhatsApp</a><a class=\"ds-main\" href=\"#\">Записаться</a></nav>",
-      "css": ".ds-bar { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 8px; padding: 10px 12px; background: rgba(255,255,255,0.97); box-shadow: 0 -10px 30px -12px rgba(10,18,34,0.3); font-family: 'Onest', system-ui, sans-serif; } .ds-bar a { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; font-weight: 600; font-size: 0.9375rem; color: #0E1A2E; background: #F4F6FA; border-radius: 14px; text-decoration: none; } .ds-bar .ds-main { color: #fff; background: #C42A30; } .ds-bar a:focus-visible { outline: 3px solid #24489E; outline-offset: 3px; }"
+      "refersTo": "nav",
+      "description": "Ссылки ink-2; активная — ink и точка цвета своего контура.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" class=\"ds-nav__link\" data-c=\"med\" aria-current=\"page\">Медицина</a><a href=\"#\" class=\"ds-nav__link\" data-c=\"fit\">Фитнес</a><a href=\"#\" class=\"ds-nav__link\" data-c=\"care\">Уход</a><a href=\"#\" class=\"ds-nav__link\">Цены</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 22px; font-family: var(--font-text, Onest, system-ui, sans-serif); } .ds-nav__link { position: relative; padding: 0.55rem 0.15rem; font-weight: 500; font-size: 0.95rem; color: var(--ink-2, #475463); text-decoration: none; transition: color 0.2s; } .ds-nav__link:hover, .ds-nav__link[aria-current=\"page\"] { color: var(--ink, #18222E); } .ds-nav__link:focus-visible { outline: 2px solid var(--ink, #18222E); outline-offset: 3px; } .ds-nav__link::after { content: \"\"; position: absolute; left: 50%; bottom: -1px; width: 6px; height: 6px; margin-left: -3px; border-radius: 50%; background: var(--ink, #18222E); transform: scale(0); transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); } .ds-nav__link[aria-current=\"page\"]::after { transform: scale(1); } .ds-nav__link[data-c=\"med\"]::after { background: var(--med, #2E6A5C); } .ds-nav__link[data-c=\"fit\"]::after { background: var(--act, #B04E2E); } .ds-nav__link[data-c=\"care\"]::after { background: var(--care, #7A5876); }"
+    },
+    {
+      "name": "Знак контура и плакат",
+      "kind": "custom",
+      "refersTo": "mark",
+      "description": "Там, где своего фото пока нет: цветное поле контура с фактурой и крупный тонкий линейный знак (линия 1.3px, не масштабируется, обрез краем). Знаки: амплитуда сустава (медицина, ЛФК), волны (массаж), волны от источника (физиотерапия), отскок мяча (дети), круги на воде (уход), лента (танцы). Без подписей «временный визуал» и без чужих фото.",
+      "html": "<div class=\"ds-poster\" aria-hidden=\"true\"><svg viewBox=\"0 0 400 400\"><circle cx=\"44\" cy=\"200\" r=\"6\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M78.5 155.9A56 56 0 0 1 78.5 244.1\"/><path d=\"M108 118A104 104 0 0 1 108 282\" stroke-opacity=\".9\"/><path d=\"M137.6 80.2A152 152 0 0 1 137.6 319.8\" stroke-opacity=\".8\"/><path d=\"M167.1 42.4A200 200 0 0 1 167.1 357.6\" stroke-opacity=\".7\"/><path d=\"M196.7 4.6A248 248 0 0 1 196.7 395.4\" stroke-opacity=\".6\"/><path d=\"M226.2 -33.3A296 296 0 0 1 226.2 433.3\" stroke-opacity=\".5\"/></svg></div>",
+      "css": ".ds-poster { position: relative; overflow: hidden; max-width: 420px; aspect-ratio: 4 / 3; border-radius: 28px; color: #BFDCCC; background: radial-gradient(80% 70% at 78% 18%, rgba(191, 220, 204, 0.2), rgba(191, 220, 204, 0) 70%), var(--med-deep, #23483F); box-shadow: 0 1px 2px rgba(27, 38, 49, 0.04), 0 14px 32px -22px rgba(27, 38, 49, 0.24); } .ds-poster svg { position: absolute; left: 50%; top: 50%; width: 78%; translate: -50% -50%; overflow: visible; fill: none; stroke: currentColor; stroke-width: 1.3; opacity: 0.62; }"
+    },
+    {
+      "name": "Заглушка изображения",
+      "kind": "custom",
+      "refersTo": "placeholder",
+      "description": "Честная заштрихованная рамка — только для документов, карты и фото входа, где иллюстрация ввела бы в заблуждение.",
+      "html": "<div class=\"ds-ph\"><span class=\"ds-ph__label\">Фото кабинета ЛФК</span><span class=\"ds-ph__spec\">Горизонтальное, 3:2, дневной свет</span></div>",
+      "css": ".ds-ph { position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 0.35rem; min-height: 180px; padding: 3rem 1.2rem 1.15rem; border-radius: 12px; overflow: hidden; background-color: #E9E7E0; background-image: repeating-linear-gradient(135deg, rgba(24, 34, 46, 0.08) 0 1px, transparent 1px 13px); color: var(--ink-2, #475463); font-family: var(--font-text, Onest, system-ui, sans-serif); } .ds-ph::before { content: \"Заглушка\"; position: absolute; top: 12px; left: 12px; font-size: 0.8125rem; font-weight: 600; line-height: 1; padding: 0.4rem 0.6rem; border-radius: 999px; background: rgba(255, 255, 255, 0.78); } .ds-ph__label { font-weight: 600; color: var(--ink, #18222E); } .ds-ph__spec { font-size: 0.9rem; }"
+    },
+    {
+      "name": "Ближайшие занятия",
+      "kind": "custom",
+      "refersTo": "next-slots",
+      "description": "Четыре ближайших занятия начиная с этой минуты: «Сегодня / Завтра / день», крупное время, название с точкой контура, тренер, метка, запись в WhatsApp. Блок полон в любой день недели.",
+      "html": "<ol class=\"ds-slots\"><li class=\"ds-slot\"><p class=\"ds-slot__when\">Сегодня</p><p class=\"ds-slot__time\">19:30</p><p class=\"ds-slot__title\"><span class=\"ds-slot__dot\"></span>Функциональный тренинг</p><p class=\"ds-slot__who\">Андрей Каневец</p><button class=\"ds-slot__btn\" type=\"button\">Записаться</button></li><li class=\"ds-slot\"><p class=\"ds-slot__when\">Завтра</p><p class=\"ds-slot__time\">09:00</p><p class=\"ds-slot__title\"><span class=\"ds-slot__dot ds-slot__dot--med\"></span>ЛФК</p><p class=\"ds-slot__who\">Медработник центра</p><span class=\"ds-slot__badge\">Сплит-группа</span><button class=\"ds-slot__btn\" type=\"button\">Записаться</button></li></ol>",
+      "css": ".ds-slots { display: grid; grid-template-columns: repeat(2, minmax(0, 220px)); gap: 16px; list-style: none; margin: 0; padding: 0; font-family: var(--font-text, Onest, system-ui, sans-serif); color: var(--ink, #1B2631); } .ds-slot { display: flex; flex-direction: column; align-items: flex-start; gap: 0.3rem; min-height: 236px; padding: 22px; border-radius: 20px; background: var(--paper, #FCFAF6); border: 1px solid var(--line, #DED5C8); box-shadow: 0 1px 2px rgba(27, 38, 49, 0.04), 0 14px 32px -22px rgba(27, 38, 49, 0.24); } .ds-slot__when { margin: 0; font-size: 0.9rem; font-weight: 600; color: var(--ink-2, #4A5461); } .ds-slot__time { margin: 0 0 0.6rem; font: 360 2.4rem/1 var(--font-display, Geologica, sans-serif); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; } .ds-slot__title { display: flex; align-items: center; gap: 0.5rem; margin: 0; font: 460 1.1rem/1.25 var(--font-display, Geologica, sans-serif); } .ds-slot__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--act, #A94F30); flex: none; } .ds-slot__dot--med { background: var(--med, #2E6153); } .ds-slot__who { margin: 0 0 0.9rem; font-size: 0.92rem; color: var(--ink-2, #4A5461); } .ds-slot__badge { margin: -0.7rem 0 0.9rem; padding: 0 0.55rem; min-height: 24px; display: inline-flex; align-items: center; border-radius: 999px; background: rgba(46, 97, 83, 0.12); color: var(--med-deep, #23483F); font-size: 0.8125rem; font-weight: 600; } .ds-slot__btn { margin-top: auto; min-height: 42px; padding: 0 1.05rem; border: 1px solid rgba(27, 38, 49, 0.24); border-radius: 999px; background: transparent; color: inherit; font: 600 0.95rem var(--font-text, Onest, system-ui, sans-serif); cursor: pointer; } .ds-slot__btn:hover { border-color: var(--ink, #1B2631); } .ds-slot__btn:focus-visible { outline: 2px solid var(--ink, #1B2631); outline-offset: 3px; }"
+    },
+    {
+      "name": "Список услуг",
+      "kind": "custom",
+      "refersTo": "svc-list",
+      "description": "Короткий список услуг раздела на главной: название, одна строка-акцент, круглая стрелка, тонкие линии цвета контура. Подробности и цены — на странице раздела.",
+      "html": "<ul class=\"ds-svc\"><li><a class=\"ds-svc__item\" href=\"#\"><span class=\"ds-svc__name\">Лечебная физкультура</span><span class=\"ds-svc__accent\">Индивидуально и в сплит-группах</span><span class=\"ds-svc__go\">→</span></a></li><li><a class=\"ds-svc__item\" href=\"#\"><span class=\"ds-svc__name\">Медицинский массаж</span><span class=\"ds-svc__accent\">После оценки состояния</span><span class=\"ds-svc__go\">→</span></a></li></ul>",
+      "css": ".ds-svc { list-style: none; margin: 0; padding: 0; max-width: 520px; border-top: 1px solid var(--med-line, #C7D4CA); font-family: var(--font-text, Onest, system-ui, sans-serif); } .ds-svc li { border-bottom: 1px solid var(--med-line, #C7D4CA); } .ds-svc__item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.2rem 1rem; align-items: center; padding: 1.05rem 0; color: var(--ink, #1B2631); text-decoration: none; } .ds-svc__name { grid-column: 1; font: 440 1.5rem/1.15 var(--font-display, Geologica, sans-serif); letter-spacing: -0.02em; transition: color 0.2s; } .ds-svc__accent { grid-column: 1; font-size: 0.95rem; color: var(--ink-2, #4A5461); } .ds-svc__go { grid-column: 2; grid-row: 1 / span 2; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--paper, #FCFAF6); transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-svc__item:hover .ds-svc__name { color: var(--med-deep, #23483F); } .ds-svc__item:hover .ds-svc__go { transform: translateX(4px); } .ds-svc__item:focus-visible { outline: 2px solid var(--ink, #1B2631); outline-offset: 3px; }"
     }
   ],
   "narrative": {
-    "northStar": "The Examination Room",
-    "overview": "Fitness that starts with an examination. The system reads as a calm, licensed center rather than a gym: a cool clinical white ground, ink-navy text, hairline rules between facts, and generous air between sections. Information and structure speak in brand blue; only actions speak in brand red. The brand's blue-to-red diagonal gradient survives from the existing identity, but as a whole-section field that the visitor passes through, never as decoration on type or small parts.\n\nThe page opens on a real hall photograph under a deep ink-navy overlay, with the real running-figure logo on a white floating plate. Everything below is quiet: soft rounded containers (18px), pill-shaped controls, two self-hosted Cyrillic faces, and motion limited to hover easing plus one authored moment, the diagnostics route drawing itself once.\n\nThe system rejects the gym template (muscle imagery, membership-card grids, hype colour) and the generic clinic template (stock doctors, icon tiles).",
+    "northStar": "Карта терренкура",
+    "overview": "Сайт читается как спокойная карта терренкура в тёплом свете: слоновая кость с едва заметной бумажной фактурой, тёплые белые панели на мягкой тени, графитово-синие надписи. Первый экран построен на настоящем фото зала: панорамные окна, дневной свет, человек у тренажёра и вид на горы; фото растворяется в тёплой светлой вуали, на которой стоят бренд «Fitness City», «Спорт и медицина», строка описания, строка доверия и три шага первого визита. Три цветовых контура владеют целыми секциями: зелень Машука — медицина по лицензии, глиняная терракота — фитнес и дети (и единственный цвет действий), вересковая слива — немедицинский уход. Нарисованных сцен и подписей «временный визуал» нет: где своих фото пока нет, работают цвет контура, фактура и крупный тонкий линейный знак. Главная читается за секунды: у каждого блока короткий заголовок и одна строка-акцент.",
     "keyCharacteristics": [
-      "Cool clinical ground (#F4F6FA) with ink-navy text (#0E1A2E), never pure black on white.",
-      "Blue for information and structure, red only for actions.",
-      "Gradient only as a full-bleed section field.",
-      "Pill controls, 18px containers, 12px inputs.",
-      "Hairline-ruled lists instead of boxed cards for facts, FAQ, hours.",
-      "Soft navy-tinted ambient shadows, negative spread; no hard shadows.",
-      "One authored motion; every other movement is a 0.3-0.6s hover ease."
+      "Первый экран — настоящее фото зала с окнами и горами под тёплой вуалью; поверх фото ничего не лежит.",
+      "Шаги первого визита — строчные цифры и тонкие линии; оценка — на спокойной глиняной карточке, без дат. Никаких кружков и пунктира.",
+      "Заголовок и одна строка-акцент вместо абзацев; утверждённые формулировки — дословно.",
+      "Цвет означает контур; терракотовая заливка означает действие.",
+      "Где фото нет — поле контура, фактура около 5% и тонкий линейный знак контура.",
+      "Пилюли для элементов управления, 20px скругление контейнеров, 28px у фото, плакатов и карточек развилки.",
+      "Одно авторское движение: фото первого экрана мягко оседает."
     ],
     "rules": [
-      { "name": "The Red Means Act Rule", "body": "Red appears only on something the visitor can press to book, call or write (and on the final route step, which is the visit). Never on headings, icons, borders or information.", "section": "colors" },
-      { "name": "The Field Rule", "body": "The blue-to-red gradient fills an entire section edge to edge. Never on text, buttons, cards, borders or small parts. On a field, the primary button inverts to white with red text so the action stays legible against the red end.", "section": "colors" },
-      { "name": "The Sentence Case Rule", "body": "No uppercase labels, no kickers or eyebrows above headings. The only uppercase text is the legally required medical warning in the footer.", "section": "typography" },
-      { "name": "The Ambient Only Rule", "body": "Every shadow is blurred, navy-tinted and negatively spread. No hard offset shadows, no black shadows.", "section": "elevation" }
+      {
+        "name": "The One Action Colour Rule",
+        "body": "Сплошная терракотовая заливка — это действие. Никакой другой оттенок не красит кнопки; на одном экране одна главная терракотовая кнопка на смысловой блок, остальные действия — контурные (`ghost`).",
+        "section": "colors"
+      },
+      {
+        "name": "The Contour Field Rule",
+        "body": "Контур владеет целой секцией через своё поле (`med-field`, `act-soft`, `care-field`, `med-deep`). Внутри секции другие контуры появляются только точкой или меткой, никогда полем.",
+        "section": "colors"
+      },
+      {
+        "name": "The Night Closes Rule",
+        "body": "Графитовая ночь — рамка страницы: тонкая плашка сверху и подвал снизу (плюс шапка чата и тост). Посреди страницы тёмное поле бывает только зелёным (`med-deep`) — это оценка.",
+        "section": "colors"
+      },
+      {
+        "name": "The Light Display Rule",
+        "body": "Заголовки Geologica не тяжелее 470; вес создаёт размер и трекинг, а не жирность. Жирный 600 — только у Onest в элементах управления и метках.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Никакого капслока и надстрочных «киккеров» над заголовками: контекст секции дают заголовок и боковая подводка `section-head__aside`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two-Second Rule",
+        "section": "typography",
+        "body": "Любой блок главной считывается за пару секунд: заголовок в два-четыре слова и одна строка-акцент; подводка секции — одна фраза. Списки, абзацы и длинные цитаты — на страницах разделов; цитата владелицы на главной — одна короткая фраза. Два заголовка страницы не начинаются одним глаголом."
+      },
+      {
+        "name": "The Photo-First Phone Rule",
+        "section": "layout",
+        "body": "На телефоне (390×844) первый экран — фото зала с окнами и горой, бренд, «Спорт и медицина», строка описания и строка доверия; действия («Позвонить», «WhatsApp», «Оценка») всегда в нижней панели, шаги первого визита идут сразу следом. Всё лишнее на ≤760px скрывается, а не сжимается."
+      },
+      {
+        "name": "The Soft-Rest Rule",
+        "section": "elevation",
+        "body": "Панели лежат на мягкой тени покоя (`shadow-rest`) со смещением вниз; при наведении — подъём. Кнопки не получают ни тени, ни свечения: наведение меняет только цвет. Никаких нулевых цветных ореолов и жёстких смещённых теней."
+      },
+      {
+        "name": "The Real Photo Rule",
+        "section": "components",
+        "body": "Только свои фото центра. Нарисованные сцены, чужие фото других клубов и подписи «временный визуал» не используются. Где своего фото нет — цветное поле контура с фактурой и крупным тонким знаком; что снять, видно в режиме «Пояснения». Светлый текст на фото — только поверх тёплого затемнения; документы, карта и вход остаются заштрихованными рамками."
+      },
+      {
+        "name": "The Type-Not-Infographic Rule",
+        "section": "components",
+        "body": "Последовательности (первый визит, как проходит оценка, как проходят занятия) рассказываются строчной цифрой и тонкой линией. Круги с цифрами, пунктирные соединители и «станции» не используются."
+      }
     ],
     "dos": [
-      "**Do** keep red for actions only: book, call, write.",
-      "**Do** use the gradient as an entire section field, with white text and white panels on it.",
-      "**Do** separate lists of facts with 1px Hairline rules rather than boxing each item.",
-      "**Do** use pills for controls and 18px corners for containers.",
-      "**Do** keep motion to hover easing on `cubic-bezier(0.16, 1, 0.3, 1)` plus the route draw, and honour `prefers-reduced-motion` by collapsing durations.",
-      "**Do** place the real logo on a white plate, both in the header and the footer."
+      "Do красить сплошной терракотой (act) только действия и держать одну главную кнопку на смысловой блок.",
+      "Do отдавать контуру целую секцию его полем (med-field, act-soft, care-field, med-deep) с фактурой grain.",
+      "Do класть панели на мягкую тень покоя и тонкую линию, а не на жирные рамки.",
+      "Do рассказывать шаги строчной цифрой и тонкой линией.",
+      "Do ставить строку лицензии и предупреждение о противопоказаниях рядом с медицинскими услугами.",
+      "Do уважать prefers-reduced-motion: фото стоит на месте.",
+      "Do держать каждый блок главной в формате «короткий заголовок + одна строка-акцент»; подробности — на страницах разделов.",
+      "Do строить визуал на своих фото зала (свет из окон, горы); где фото ещё нет — поле контура, фактура и крупный тонкий знак.",
+      "Do брать утверждённые формулировки дословно: «Fitness City», «Спорт и медицина», «Эффективные тренировки, восстановление и укрепление здоровья», «Выберите раздел», «Даём понятные рекомендации, с чего начать»."
     ],
     "donts": [
-      "**Don't** put the gradient on text, buttons, cards or borders.",
-      "**Don't** use red for headings, icons or informational emphasis.",
-      "**Don't** add kickers or eyebrows above headings, or uppercase labels (the footer medical warning is the sole legal exception).",
-      "**Don't** use hard offset or black shadows.",
-      "**Don't** ship the yellow dashed prototype markers; they are build-time placeholders, not part of the system, and must be removed before launch."
+      "Don't рисовать кружки с цифрами и пунктирные линии маршрута.",
+      "Don't добавлять тень или свечение под кнопки.",
+      "Don't выпускать ленты карточек за край контейнера: на главной специалисты — сетка в ширину контейнера.",
+      "Don't писать штампами («эффективные методики», «здоровье — инвестиция», «начните путь к здоровью»); утверждённые заказчиком строки не переписывать.",
+      "Don't подменять иллюстрацией документы, карту или фото входа.",
+      "Don't смешивать медицину и уход в одном поле или одной метке; уход всегда помечен как немедицинский.",
+      "Don't ставить капслок-надзаголовки над заголовками секций.",
+      "Don't переносить в рабочий сайт элементы прототипа: «Пояснения», жёлтые выноски, демо-чат.",
+      "Don't ставить на главную длинные цитаты, абзацы и раскрытые карточки специалистов; не повторять одну фразу (цена, призыв) в каждой строке списка.",
+      "Don't рисовать мультяшные сцены («лесенки, коврики, горшочки»), ставить чужие фото других клубов и подписи «временный визуал».",
+      "Don't класть карточки и плашки поверх фото первого экрана и ставить текст на фото без вуали или затемнения.",
+      "Don't указывать конкретные даты и праздничные оговорки в анонсе оценки на главной."
     ]
   }
 }
